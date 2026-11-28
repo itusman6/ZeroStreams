@@ -524,7 +524,7 @@
     "uri": "mls/2026-11-28/cin-nsh",
     "starts_at": 1795908600,
     "ends_at": 1795919400,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/mls/2026-11-28/cin-nsh"
   },
   {
@@ -1065,6 +1065,17 @@
     "ends_at": 10860,
     "status": "live",
     "page": "https://ppv.st/live/tennis-channel"
+  },
+  {
+    "name": "WWE Survivor Series: WarGames",
+    "poster": "https://static.ppvservices.st/assets/thumb/98f83fafc8f8165ae196ebe6e614ebcf-thumbnail.jpg",
+    "tag": "Wrestling",
+    "category": "Wrestling",
+    "uri": "wwe-survivor-series-wargames-33085",
+    "starts_at": 1795906800,
+    "ends_at": 1795924800,
+    "status": "live",
+    "page": "https://ppv.st/live/wwe-survivor-series-wargames-33085"
   },
   {
     "name": "AEW Saturday Night Collision",
