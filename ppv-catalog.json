@@ -73,7 +73,7 @@
     "uri": "cfb/2026-11-28/gt-uga",
     "starts_at": 1795897800,
     "ends_at": 1795912200,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cfb/2026-11-28/gt-uga"
   },
   {
@@ -84,7 +84,7 @@
     "uri": "cfb/2026-11-28/usc-ucla",
     "starts_at": 1795897800,
     "ends_at": 1795912200,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cfb/2026-11-28/usc-ucla"
   },
   {
@@ -95,7 +95,7 @@
     "uri": "cfb/2026-11-28/cin-byu",
     "starts_at": 1795897800,
     "ends_at": 1795912200,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cfb/2026-11-28/cin-byu"
   },
   {
@@ -106,7 +106,7 @@
     "uri": "cfb/2026-11-28/duke-wake",
     "starts_at": 1795897800,
     "ends_at": 1795912200,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cfb/2026-11-28/duke-wake"
   },
   {
@@ -559,17 +559,6 @@
     "ends_at": 1795993200,
     "status": "upcoming",
     "page": "https://ppv.st/live/players-championship-finals--day-3-session-2-33047"
-  },
-  {
-    "name": "Charlotte FC vs Chicago Fire FC",
-    "poster": "https://static.ppvservices.st/assets/thumb/f924e08089b39bdf94a94ed2c5ab8e83-thumbnail.jpg",
-    "tag": "MLS",
-    "category": "Football",
-    "uri": "mls/2026-11-28/clt-chi",
-    "starts_at": 1795887000,
-    "ends_at": 1795897800,
-    "status": "live",
-    "page": "https://ppv.st/live/mls/2026-11-28/clt-chi"
   },
   {
     "name": "Houston Dynamo FC vs San Jose Earthquakes",
