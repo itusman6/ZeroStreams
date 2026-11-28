@@ -550,17 +550,6 @@
     "page": "https://ppv.st/live/players-championship-finals--day-3-session-2-33047"
   },
   {
-    "name": "M\u00e1laga vs Athletic Club",
-    "poster": "https://static.ppvservices.st/assets/thumb/f86df93a58ee3da62206427d90d2c49b-thumbnail.jpg",
-    "tag": "LaLiga",
-    "category": "Football",
-    "uri": "laliga/2026-11-28/mcf-ath",
-    "starts_at": 1795878900,
-    "ends_at": 1795887900,
-    "status": "live",
-    "page": "https://ppv.st/live/laliga/2026-11-28/mcf-ath"
-  },
-  {
     "name": "Excelsior vs Telstar",
     "poster": "https://static.ppvservices.st/assets/thumb/859c681aa8b1c911c155e0a4d2870fd0-thumbnail.jpg",
     "tag": "Eredivisie",
@@ -634,7 +623,7 @@
     "uri": "eredivisie/2026-11-28/psv-gae",
     "starts_at": 1795887900,
     "ends_at": 1795896900,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/eredivisie/2026-11-28/psv-gae"
   },
   {
