@@ -528,17 +528,6 @@
     "page": "https://ppv.st/live/mls/2026-11-28/hou-sj"
   },
   {
-    "name": "Inter Milan vs Genoa",
-    "poster": "https://static.ppvservices.st/assets/thumb/91e08dbfd074134b3189c8a6a20fd244-thumbnail.jpg",
-    "tag": "Serie A",
-    "category": "Football",
-    "uri": "seriea/2026-11-28/int-gen",
-    "starts_at": 1795895100,
-    "ends_at": 1795904100,
-    "status": "live",
-    "page": "https://ppv.st/live/seriea/2026-11-28/int-gen"
-  },
-  {
     "name": "Real Madrid vs Alav\u00e9s",
     "poster": "https://static.ppvservices.st/assets/thumb/f95a111da4b9c7a3a69ff9f47462a984-thumbnail.jpg",
     "tag": "LaLiga",
