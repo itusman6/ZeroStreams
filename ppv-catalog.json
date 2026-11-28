@@ -495,6 +495,17 @@
     "page": "https://ppv.st/live/nba/2026-11-29/min-sac"
   },
   {
+    "name": "Agit Kabayel vs Nelson Hysa",
+    "poster": "https://static.ppvservices.st/assets/thumb/b6f09a7b0c2400a1211145b2fa1a41ad-thumbnail.jpg",
+    "tag": "Boxing",
+    "category": "Combat Sports",
+    "uri": "agit-kabayel-vs-nelson-hysa-33084",
+    "starts_at": 1795888800,
+    "ends_at": 1795910400,
+    "status": "live",
+    "page": "https://ppv.st/live/agit-kabayel-vs-nelson-hysa-33084"
+  },
+  {
     "name": "Willow",
     "poster": "https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -548,17 +559,6 @@
     "ends_at": 1795993200,
     "status": "upcoming",
     "page": "https://ppv.st/live/players-championship-finals--day-3-session-2-33047"
-  },
-  {
-    "name": "Excelsior vs Telstar",
-    "poster": "https://static.ppvservices.st/assets/thumb/859c681aa8b1c911c155e0a4d2870fd0-thumbnail.jpg",
-    "tag": "Eredivisie",
-    "category": "Football",
-    "uri": "eredivisie/2026-11-28/exc-tel",
-    "starts_at": 1795879800,
-    "ends_at": 1795888800,
-    "status": "live",
-    "page": "https://ppv.st/live/eredivisie/2026-11-28/exc-tel"
   },
   {
     "name": "Torino vs Lazio",
@@ -1206,7 +1206,7 @@
     "uri": "f1/2026/qatar/qualifying",
     "starts_at": 1795888800,
     "ends_at": 1795896000,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/f1/2026/qatar/qualifying"
   },
   {
