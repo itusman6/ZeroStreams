@@ -271,7 +271,7 @@
     "uri": "nba/2026-11-28/phi-hou",
     "starts_at": 1795915800,
     "ends_at": 1795926600,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nba/2026-11-28/phi-hou"
   },
   {
@@ -447,7 +447,7 @@
     "uri": "mls/2026-11-28/lafc-stl",
     "starts_at": 1795915800,
     "ends_at": 1795926600,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/mls/2026-11-28/lafc-stl"
   },
   {
