@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-29T13:45:48.292300+00:00",
+  "updated_utc": "2026-11-29T14:03:37.240343+00:00",
   "pages": 56,
   "candidate_urls": 56,
   "live_urls": 0,
@@ -14,17 +14,43 @@
   "errors": [],
   "ppv": {
     "status": "embed-only",
-    "active_events": 78,
+    "active_events": 77,
     "direct_candidates": 0,
-    "embed_only_events": 78,
+    "embed_only_events": 77,
     "errors": []
   },
   "event_groups": 46,
-  "event_posters": 25,
-  "roxie_source": "https://roxiestreams.info/",
+  "event_posters": 23,
+  "roxie_source": "https://roxiestreams.biz/",
   "roxie_attempts": [
     {
       "base": "https://roxiestreams.info/",
+      "pages": 56,
+      "errors": [
+        {
+          "page": "https://roxiestreams.info/mlb",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "page": "https://roxiestreams.info/motorsports",
+          "error": "<urlopen error [Errno 111] Connection refused>"
+        },
+        {
+          "page": "https://roxiestreams.info/nfl-streams-1",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "page": "https://roxiestreams.info/nba-streams-5",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "page": "https://roxiestreams.info/nfl-streams-10",
+          "error": "The read operation timed out"
+        }
+      ]
+    },
+    {
+      "base": "https://roxiestreams.biz/",
       "pages": 56,
       "errors": []
     }

@@ -407,17 +407,6 @@
     "page": "https://ppv.st/live/players-championship-finals--day-3-session-2-33047"
   },
   {
-    "name": "Udinese vs Fiorentina",
-    "poster": "https://static.ppvservices.st/assets/thumb/371acd6d6fee618b84000e867387d934-thumbnail.jpg",
-    "tag": "Serie A",
-    "category": "Football",
-    "uri": "seriea/2026-11-29/udi-fio",
-    "starts_at": 1795951800,
-    "ends_at": 1795960800,
-    "status": "live",
-    "page": "https://ppv.st/live/seriea/2026-11-29/udi-fio"
-  },
-  {
     "name": "Everton vs Liverpool",
     "poster": "https://static.ppvservices.st/assets/thumb/e53a43b2efb0f13776be57f6212e573a-thumbnail.jpg",
     "tag": "Premier League",
@@ -480,7 +469,7 @@
     "uri": "seriea/2026-11-29/sas-nap",
     "starts_at": 1795960800,
     "ends_at": 1795969800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/seriea/2026-11-29/sas-nap"
   },
   {
@@ -491,7 +480,7 @@
     "uri": "allsvenskan/2026-11-29/deg-org",
     "starts_at": 1795960800,
     "ends_at": 1795969800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/allsvenskan/2026-11-29/deg-org"
   },
   {
