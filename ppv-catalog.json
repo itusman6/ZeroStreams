@@ -88,17 +88,6 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Miami Heat vs Cleveland Cavaliers",
-    "poster": "https://static.ppvservices.st/assets/thumb/4a56361ce0e0de05042b64a58a980b89-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-11-29/mia-cle",
-    "starts_at": 1795984200,
-    "ends_at": 1795995000,
-    "status": "live",
-    "page": "https://ppv.st/live/nba/2026-11-29/mia-cle"
-  },
-  {
     "name": "Los Angeles Lakers vs Memphis Grizzlies",
     "poster": "https://static.ppvservices.st/assets/thumb/83aaa97845449755481889c3826c1413-thumbnail.jpg",
     "tag": "NBA",
