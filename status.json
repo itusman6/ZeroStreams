@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-29T00:31:24.916610+00:00",
+  "updated_utc": "2026-11-29T00:45:49.760210+00:00",
   "pages": 60,
   "candidate_urls": 53,
   "live_urls": 0,
@@ -8,19 +8,18 @@
   "not_checked_urls": 53,
   "validation_mode": "discovery_only",
   "unavailable_urls": 0,
-  "live_entries": 47,
-  "upcoming_entries": 6,
+  "live_entries": 53,
+  "upcoming_entries": 0,
   "unsupported_pages": [],
   "errors": [],
   "ppv": {
-    "status": "embed-only",
-    "active_events": 100,
-    "direct_candidates": 0,
-    "embed_only_events": 100,
-    "errors": []
+    "status": "unavailable",
+    "error": "<urlopen error [Errno -2] Name or service not known>",
+    "active_events": 0,
+    "direct_candidates": 0
   },
   "event_groups": 50,
-  "event_posters": 15,
+  "event_posters": 0,
   "roxie_source": "https://roxiestreams.info/",
   "roxie_attempts": [
     {
