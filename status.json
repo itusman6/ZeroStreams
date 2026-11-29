@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-29T22:46:01.539063+00:00",
+  "updated_utc": "2026-11-29T23:01:06.077578+00:00",
   "pages": 54,
   "candidate_urls": 58,
   "live_urls": 0,
@@ -8,15 +8,15 @@
   "not_checked_urls": 58,
   "validation_mode": "discovery_only",
   "unavailable_urls": 0,
-  "live_entries": 50,
-  "upcoming_entries": 8,
+  "live_entries": 54,
+  "upcoming_entries": 4,
   "unsupported_pages": [],
   "errors": [],
   "ppv": {
     "status": "embed-only",
-    "active_events": 46,
+    "active_events": 45,
     "direct_candidates": 0,
-    "embed_only_events": 46,
+    "embed_only_events": 45,
     "errors": []
   },
   "event_groups": 46,
