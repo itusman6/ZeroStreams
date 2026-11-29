@@ -407,28 +407,6 @@
     "page": "https://ppv.st/live/players-championship-finals--day-3-session-2-33047"
   },
   {
-    "name": "Sassuolo vs Napoli",
-    "poster": "https://static.ppvservices.st/assets/thumb/86afd5af64c2dce719e10b0db7d20740-thumbnail.jpg",
-    "tag": "Serie A",
-    "category": "Football",
-    "uri": "seriea/2026-11-29/sas-nap",
-    "starts_at": 1795960800,
-    "ends_at": 1795969800,
-    "status": "live",
-    "page": "https://ppv.st/live/seriea/2026-11-29/sas-nap"
-  },
-  {
-    "name": "Degerfors IF vs \u00d6rgryte IS",
-    "poster": "https://static.ppvservices.st/assets/thumb/cd7caf013064eb290cebfb74a4dff44a-thumbnail.jpg",
-    "tag": "Allsvenskan",
-    "category": "Football",
-    "uri": "allsvenskan/2026-11-29/deg-org",
-    "starts_at": 1795960800,
-    "ends_at": 1795969800,
-    "status": "live",
-    "page": "https://ppv.st/live/allsvenskan/2026-11-29/deg-org"
-  },
-  {
     "name": "Brighton & Hove Albion vs Newcastle United",
     "poster": "https://static.ppvservices.st/assets/thumb/cc5907b93b73b77d0740a7d9ac7cd2a9-thumbnail.jpg",
     "tag": "Premier League",
@@ -513,7 +491,7 @@
     "uri": "bundesliga/2026-11-29/tsg-fca",
     "starts_at": 1795969800,
     "ends_at": 1795978800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/bundesliga/2026-11-29/tsg-fca"
   },
   {
@@ -524,7 +502,7 @@
     "uri": "pl/2026-11-29/ars-mci",
     "starts_at": 1795969800,
     "ends_at": 1795978800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/pl/2026-11-29/ars-mci"
   },
   {
