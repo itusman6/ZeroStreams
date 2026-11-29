@@ -18,7 +18,7 @@
     "uri": "nfl/2026-11-29/no-cin",
     "starts_at": 1795975200,
     "ends_at": 1795989600,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nfl/2026-11-29/no-cin"
   },
   {
@@ -29,7 +29,7 @@
     "uri": "nfl/2026-11-29/nyg-ind",
     "starts_at": 1795975200,
     "ends_at": 1795989600,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nfl/2026-11-29/nyg-ind"
   },
   {
@@ -40,7 +40,7 @@
     "uri": "nfl/2026-11-29/nyj-mia",
     "starts_at": 1795975200,
     "ends_at": 1795989600,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nfl/2026-11-29/nyj-mia"
   },
   {
@@ -51,7 +51,7 @@
     "uri": "nfl/2026-11-29/atl-min",
     "starts_at": 1795975200,
     "ends_at": 1795989600,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nfl/2026-11-29/atl-min"
   },
   {
@@ -62,7 +62,7 @@
     "uri": "nfl/2026-11-29/ten-jax",
     "starts_at": 1795975200,
     "ends_at": 1795989600,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nfl/2026-11-29/ten-jax"
   },
   {
@@ -73,7 +73,7 @@
     "uri": "nfl/2026-11-29/bal-hou",
     "starts_at": 1795975200,
     "ends_at": 1795989600,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nfl/2026-11-29/bal-hou"
   },
   {
@@ -150,7 +150,7 @@
     "uri": "cbb/2026-11-29/mem-day",
     "starts_at": 1795975200,
     "ends_at": 1795986000,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cbb/2026-11-29/mem-day"
   },
   {
