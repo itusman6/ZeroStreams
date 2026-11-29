@@ -84,7 +84,7 @@
     "uri": "cfb/2026-11-28/asu-ariz",
     "starts_at": 1795917600,
     "ends_at": 1795932000,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cfb/2026-11-28/asu-ariz"
   },
   {
@@ -229,17 +229,6 @@
     "ends_at": 10740,
     "status": "live",
     "page": "https://ppv.st/live/247-fox-footy"
-  },
-  {
-    "name": "Brooklyn Nets vs Charlotte Hornets",
-    "poster": "https://static.ppvservices.st/assets/thumb/e704c7a5fdbae6d9044284398d635bf9-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-11-28/bkn-cha",
-    "starts_at": 1795906800,
-    "ends_at": 1795917600,
-    "status": "live",
-    "page": "https://ppv.st/live/nba/2026-11-28/bkn-cha"
   },
   {
     "name": "Indiana Pacers vs Chicago Bulls",
@@ -792,17 +781,6 @@
     "page": "https://ppv.st/live/nhl-network-29780"
   },
   {
-    "name": "Tampa Bay Lightning vs Florida Panthers",
-    "poster": "https://static.ppvservices.st/assets/thumb/645ee456ed6ec65dcadd792b6662579c-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-11-28/tb-fla",
-    "starts_at": 1795906800,
-    "ends_at": 1795917600,
-    "status": "live",
-    "page": "https://ppv.st/live/nhl/2026-11-28/tb-fla"
-  },
-  {
     "name": "Nashville Predators vs Detroit Red Wings",
     "poster": "https://static.ppvservices.st/assets/thumb/61c2aa1e2b2c6867d4482dd75d254e28-thumbnail.jpg",
     "tag": "NHL",
@@ -898,7 +876,7 @@
     "uri": "nhl/2026-11-28/sj-col",
     "starts_at": 1795917600,
     "ends_at": 1795928400,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-11-28/sj-col"
   },
   {
@@ -909,7 +887,7 @@
     "uri": "nhl/2026-11-28/ana-la",
     "starts_at": 1795917600,
     "ends_at": 1795928400,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-11-28/ana-la"
   },
   {
