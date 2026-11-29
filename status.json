@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-29T01:01:07.865243+00:00",
+  "updated_utc": "2026-11-29T01:16:05.490834+00:00",
   "pages": 60,
   "candidate_urls": 55,
   "live_urls": 0,
@@ -14,9 +14,9 @@
   "errors": [],
   "ppv": {
     "status": "embed-only",
-    "active_events": 99,
+    "active_events": 98,
     "direct_candidates": 0,
-    "embed_only_events": 99,
+    "embed_only_events": 98,
     "errors": []
   },
   "event_groups": 50,
