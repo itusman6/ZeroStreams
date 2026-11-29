@@ -407,50 +407,6 @@
     "page": "https://ppv.st/live/players-championship-finals--day-3-session-2-33047"
   },
   {
-    "name": "Brighton & Hove Albion vs Newcastle United",
-    "poster": "https://static.ppvservices.st/assets/thumb/cc5907b93b73b77d0740a7d9ac7cd2a9-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "pl/2026-11-29/bha-new",
-    "starts_at": 1795961100,
-    "ends_at": 1795970100,
-    "status": "live",
-    "page": "https://ppv.st/live/pl/2026-11-29/bha-new"
-  },
-  {
-    "name": "Crystal Palace vs Hull City",
-    "poster": "https://static.ppvservices.st/assets/thumb/c62daf598130cd9cd42eb43daaa2a406-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "pl/2026-11-29/cry-hul",
-    "starts_at": 1795961100,
-    "ends_at": 1795970100,
-    "status": "live",
-    "page": "https://ppv.st/live/pl/2026-11-29/cry-hul"
-  },
-  {
-    "name": "Fulham vs AFC Bournemouth",
-    "poster": "https://static.ppvservices.st/assets/thumb/e01e7f6c393e253850ee8f09a1c27e34-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "pl/2026-11-29/ful-bou",
-    "starts_at": 1795961100,
-    "ends_at": 1795970100,
-    "status": "live",
-    "page": "https://ppv.st/live/pl/2026-11-29/ful-bou"
-  },
-  {
-    "name": "Sunderland vs Tottenham Hotspur",
-    "poster": "https://static.ppvservices.st/assets/thumb/80d4fd34c745e9d61272fce0d25baff3-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "pl/2026-11-29/sun-tot",
-    "starts_at": 1795961100,
-    "ends_at": 1795970100,
-    "status": "live",
-    "page": "https://ppv.st/live/pl/2026-11-29/sun-tot"
-  },
-  {
     "name": "SC Freiburg vs RB Leipzig",
     "poster": "https://static.ppvservices.st/assets/thumb/89de945b950b4ae468218da011951e37-thumbnail.jpg",
     "tag": "Bundesliga",
