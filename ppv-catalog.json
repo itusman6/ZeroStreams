@@ -11,17 +11,6 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
-    "name": "South Carolina Gamecocks vs Clemson Tigers",
-    "poster": "https://static.ppvservices.st/assets/thumb/6aa4e2150b402ced094e1d7088444055-thumbnail.jpg",
-    "tag": "College Football",
-    "category": "American Football",
-    "uri": "cfb/2026-11-28/sc-clem",
-    "starts_at": 1795896000,
-    "ends_at": 1795910400,
-    "status": "live",
-    "page": "https://ppv.st/live/cfb/2026-11-28/sc-clem"
-  },
-  {
     "name": "Georgia Tech Yellow Jackets vs Georgia Bulldogs",
     "poster": "https://static.ppvservices.st/assets/thumb/a21fd08169ad357bada2af18982fd9b9-thumbnail.jpg",
     "tag": "College Football",
@@ -106,7 +95,7 @@
     "uri": "cfb/2026-11-28/pur-iu",
     "starts_at": 1795910400,
     "ends_at": 1795924800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cfb/2026-11-28/pur-iu"
   },
   {
@@ -117,7 +106,7 @@
     "uri": "cfb/2026-11-28/tenn-van",
     "starts_at": 1795910400,
     "ends_at": 1795924800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cfb/2026-11-28/tenn-van"
   },
   {
@@ -460,17 +449,6 @@
     "ends_at": 1796014800,
     "status": "upcoming",
     "page": "https://ppv.st/live/nba/2026-11-29/min-sac"
-  },
-  {
-    "name": "Agit Kabayel vs Nelson Hysa",
-    "poster": "https://static.ppvservices.st/assets/thumb/b6f09a7b0c2400a1211145b2fa1a41ad-thumbnail.jpg",
-    "tag": "Boxing",
-    "category": "Combat Sports",
-    "uri": "agit-kabayel-vs-nelson-hysa-33084",
-    "starts_at": 1795888800,
-    "ends_at": 1795910400,
-    "status": "live",
-    "page": "https://ppv.st/live/agit-kabayel-vs-nelson-hysa-33084"
   },
   {
     "name": "Willow",
@@ -891,17 +869,6 @@
     "page": "https://ppv.st/live/nhl-network-29780"
   },
   {
-    "name": "Montreal Canadiens vs Vegas Golden Knights",
-    "poster": "https://static.ppvservices.st/assets/thumb/40e55521805071625a77b122b26292d8-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-11-28/mtl-vgk",
-    "starts_at": 1795899600,
-    "ends_at": 1795910400,
-    "status": "live",
-    "page": "https://ppv.st/live/nhl/2026-11-28/mtl-vgk"
-  },
-  {
     "name": "Tampa Bay Lightning vs Florida Panthers",
     "poster": "https://static.ppvservices.st/assets/thumb/645ee456ed6ec65dcadd792b6662579c-thumbnail.jpg",
     "tag": "NHL",
@@ -920,7 +887,7 @@
     "uri": "nhl/2026-11-28/nsh-det",
     "starts_at": 1795910400,
     "ends_at": 1795921200,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-11-28/nsh-det"
   },
   {
@@ -931,7 +898,7 @@
     "uri": "nhl/2026-11-28/wpg-nj",
     "starts_at": 1795910400,
     "ends_at": 1795921200,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-11-28/wpg-nj"
   },
   {
@@ -942,7 +909,7 @@
     "uri": "nhl/2026-11-28/cgy-nyr",
     "starts_at": 1795910400,
     "ends_at": 1795921200,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-11-28/cgy-nyr"
   },
   {
@@ -953,7 +920,7 @@
     "uri": "nhl/2026-11-28/tor-pit",
     "starts_at": 1795910400,
     "ends_at": 1795921200,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-11-28/tor-pit"
   },
   {
@@ -964,7 +931,7 @@
     "uri": "nhl/2026-11-28/ott-car",
     "starts_at": 1795910400,
     "ends_at": 1795921200,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-11-28/ott-car"
   },
   {
@@ -975,7 +942,7 @@
     "uri": "nhl/2026-11-28/wsh-stl",
     "starts_at": 1795910400,
     "ends_at": 1795921200,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-11-28/wsh-stl"
   },
   {
