@@ -407,17 +407,6 @@
     "page": "https://ppv.st/live/players-championship-finals--day-3-session-2-33047"
   },
   {
-    "name": "AS Roma vs Monza",
-    "poster": "https://static.ppvservices.st/assets/thumb/cdb15cb20a0bdaec01226b941f076230-thumbnail.jpg",
-    "tag": "Serie A",
-    "category": "Football",
-    "uri": "seriea/2026-11-29/roma-mon",
-    "starts_at": 1795971600,
-    "ends_at": 1795980600,
-    "status": "live",
-    "page": "https://ppv.st/live/seriea/2026-11-29/roma-mon"
-  },
-  {
     "name": "Celta Vigo vs Villarreal",
     "poster": "https://static.ppvservices.st/assets/thumb/c894ec81b5542d753ddd9b43ad7cfc26-thumbnail.jpg",
     "tag": "LaLiga",
