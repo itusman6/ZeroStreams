@@ -572,6 +572,17 @@
     "page": "https://ppv.st/live/laliga/2026-11-30/esp-get"
   },
   {
+    "name": "Coventry City vs Ipswich Town",
+    "poster": "https://static.ppvservices.st/assets/thumb/0aeacbf2c72e7bdbef40699d2baffac1-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-01/cov-ips",
+    "starts_at": 1796155200,
+    "ends_at": 1796164200,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-01/cov-ips"
+  },
+  {
     "name": "Real Sociedad vs Real Madrid",
     "poster": "https://static.ppvservices.st/assets/thumb/1a290c2123db8e54f18bfd0579fee777-thumbnail.jpg",
     "tag": "LaLiga",
@@ -581,6 +592,94 @@
     "ends_at": 1796243400,
     "status": "upcoming",
     "page": "https://ppv.st/live/laliga/2026-12-02/rso-rma"
+  },
+  {
+    "name": "Chelsea vs Crystal Palace",
+    "poster": "https://static.ppvservices.st/assets/thumb/5711b5072387209ac8f9897aa982c1e8-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-02/che-cry",
+    "starts_at": 1796239800,
+    "ends_at": 1796248800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-02/che-cry"
+  },
+  {
+    "name": "Hull City vs Nottingham Forest",
+    "poster": "https://static.ppvservices.st/assets/thumb/53f79c769e6935f893ec572ec72df1a8-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-02/hul-nfo",
+    "starts_at": 1796239800,
+    "ends_at": 1796248800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-02/hul-nfo"
+  },
+  {
+    "name": "Liverpool vs Sunderland",
+    "poster": "https://static.ppvservices.st/assets/thumb/b8b8019daf56975b24830d01aaaa69d8-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-02/liv-sun",
+    "starts_at": 1796239800,
+    "ends_at": 1796248800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-02/liv-sun"
+  },
+  {
+    "name": "Manchester City vs Leeds United",
+    "poster": "https://static.ppvservices.st/assets/thumb/3fb0d36d657b0a5e979c6bf6112dfebc-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-02/mci-lee",
+    "starts_at": 1796239800,
+    "ends_at": 1796248800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-02/mci-lee"
+  },
+  {
+    "name": "AFC Bournemouth vs Brighton & Hove Albion",
+    "poster": "https://static.ppvservices.st/assets/thumb/2142c3b580bb09936d8e33e9dac6bb71-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-02/bou-bha",
+    "starts_at": 1796242500,
+    "ends_at": 1796251500,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-02/bou-bha"
+  },
+  {
+    "name": "Aston Villa vs Everton",
+    "poster": "https://static.ppvservices.st/assets/thumb/c6b79026c0477d6fd1e77cc87bc6d2dd-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-02/avl-eve",
+    "starts_at": 1796242500,
+    "ends_at": 1796251500,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-02/avl-eve"
+  },
+  {
+    "name": "Brentford vs Arsenal",
+    "poster": "https://static.ppvservices.st/assets/thumb/84607faafa1dee1783eda98160360aab-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-02/bre-ars",
+    "starts_at": 1796242500,
+    "ends_at": 1796251500,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-02/bre-ars"
+  },
+  {
+    "name": "Newcastle United vs Manchester United",
+    "poster": "https://static.ppvservices.st/assets/thumb/3591770fe188d6b2fffd032cda97ab48-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-02/new-mun",
+    "starts_at": 1796242500,
+    "ends_at": 1796251500,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-02/new-mun"
   },
   {
     "name": "Barcelona vs Atl\u00e9tico Madrid",
@@ -594,6 +693,72 @@
     "page": "https://ppv.st/live/laliga/2026-12-02/bar-atm"
   },
   {
+    "name": "New England Revolution vs Philadelphia Union",
+    "poster": "https://static.ppvservices.st/assets/thumb/92b4fce7b6c33b137c08c2f2b9699255-thumbnail.jpg",
+    "tag": "MLS",
+    "category": "Football",
+    "uri": "mls/2026-12-02/ne-phi",
+    "starts_at": 1796256000,
+    "ends_at": 1796266800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/mls/2026-12-02/ne-phi"
+  },
+  {
+    "name": "FC Dallas vs Portland Timbers",
+    "poster": "https://static.ppvservices.st/assets/thumb/5793d1aefa9075b1fafae3a5b31bdb24-thumbnail.jpg",
+    "tag": "MLS",
+    "category": "Football",
+    "uri": "mls/2026-12-02/dal-por",
+    "starts_at": 1796259600,
+    "ends_at": 1796270400,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/mls/2026-12-02/dal-por"
+  },
+  {
+    "name": "St. Louis CITY SC vs LAFC",
+    "poster": "https://static.ppvservices.st/assets/thumb/dd3e757b37471d7e0a4738249ea695c8-thumbnail.jpg",
+    "tag": "MLS",
+    "category": "Football",
+    "uri": "mls/2026-12-02/stl-lafc",
+    "starts_at": 1796259600,
+    "ends_at": 1796270400,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/mls/2026-12-02/stl-lafc"
+  },
+  {
+    "name": "San Jose Earthquakes vs Houston Dynamo FC",
+    "poster": "https://static.ppvservices.st/assets/thumb/1c99693508949832fc71a5df384583ec-thumbnail.jpg",
+    "tag": "MLS",
+    "category": "Football",
+    "uri": "mls/2026-12-02/sj-hou",
+    "starts_at": 1796266800,
+    "ends_at": 1796277600,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/mls/2026-12-02/sj-hou"
+  },
+  {
+    "name": "Tottenham Hotspur vs Fulham",
+    "poster": "https://static.ppvservices.st/assets/thumb/9253c50455f9223a9ec0c8334c82e3b7-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-03/tot-ful",
+    "starts_at": 1796328000,
+    "ends_at": 1796337000,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-03/tot-ful"
+  },
+  {
+    "name": "Telstar vs FC Groningen",
+    "poster": "https://static.ppvservices.st/assets/thumb/e200ce2632a70f28e02ca98d468c4062-thumbnail.jpg",
+    "tag": "Eredivisie",
+    "category": "Football",
+    "uri": "eredivisie/2026-12-04/tel-gro",
+    "starts_at": 1796410800,
+    "ends_at": 1796419800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/eredivisie/2026-12-04/tel-gro"
+  },
+  {
     "name": "Bayern Munich vs SC Paderborn 07",
     "poster": "https://static.ppvservices.st/assets/thumb/2053ea9d677bb58d8cc6b417962ba103-thumbnail.jpg",
     "tag": "Bundesliga",
@@ -603,6 +768,28 @@
     "ends_at": 1796421600,
     "status": "upcoming",
     "page": "https://ppv.st/live/bundesliga/2026-12-04/bay-scp"
+  },
+  {
+    "name": "Bologna vs AS Roma",
+    "poster": "https://static.ppvservices.st/assets/thumb/bedf7631f51f3562da6653e22d54fed3-thumbnail.jpg",
+    "tag": "Serie A",
+    "category": "Football",
+    "uri": "seriea/2026-12-04/bol-roma",
+    "starts_at": 1796413500,
+    "ends_at": 1796422500,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/seriea/2026-12-04/bol-roma"
+  },
+  {
+    "name": "Toulouse vs Paris Saint-Germain",
+    "poster": "https://static.ppvservices.st/assets/thumb/3aa480b33d8995092bb6142833b67a16-thumbnail.jpg",
+    "tag": "Ligue 1",
+    "category": "Football",
+    "uri": "ligue1/2026-12-04/tou-psg",
+    "starts_at": 1796413500,
+    "ends_at": 1796422500,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/ligue1/2026-12-04/tou-psg"
   },
   {
     "name": "Alav\u00e9s vs Espanyol",
@@ -616,6 +803,17 @@
     "page": "https://ppv.st/live/laliga/2026-12-04/ala-esp"
   },
   {
+    "name": "Chelsea vs Liverpool",
+    "poster": "https://static.ppvservices.st/assets/thumb/84c9da9953e0f36486ca09573b558b21-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-05/che-liv",
+    "starts_at": 1796473800,
+    "ends_at": 1796482800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-05/che-liv"
+  },
+  {
     "name": "Racing Santander vs Deportivo",
     "poster": "https://static.ppvservices.st/assets/thumb/f8e5690ee34e02ee9edfb59b95eb4efe-thumbnail.jpg",
     "tag": "LaLiga",
@@ -625,6 +823,17 @@
     "ends_at": 1796484600,
     "status": "upcoming",
     "page": "https://ppv.st/live/laliga/2026-12-05/rac-dep"
+  },
+  {
+    "name": "Monza vs Como",
+    "poster": "https://static.ppvservices.st/assets/thumb/5cb2778a2c043909292dbcb738dbc36f-thumbnail.jpg",
+    "tag": "Serie A",
+    "category": "Football",
+    "uri": "seriea/2026-12-05/mon-como",
+    "starts_at": 1796479200,
+    "ends_at": 1796488200,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/seriea/2026-12-05/mon-como"
   },
   {
     "name": "1. FC Union Berlin vs Hamburg SV",
@@ -682,6 +891,50 @@
     "page": "https://ppv.st/live/bundesliga/2026-12-05/scf-tsg"
   },
   {
+    "name": "AFC Bournemouth vs Hull City",
+    "poster": "https://static.ppvservices.st/assets/thumb/bfb4200b89e061a9b981e3d735400c05-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-05/bou-hul",
+    "starts_at": 1796482800,
+    "ends_at": 1796491800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-05/bou-hul"
+  },
+  {
+    "name": "Aston Villa vs Crystal Palace",
+    "poster": "https://static.ppvservices.st/assets/thumb/979215d240c8a3bf8ab18e9e3a162c9c-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-05/avl-cry",
+    "starts_at": 1796482800,
+    "ends_at": 1796491800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-05/avl-cry"
+  },
+  {
+    "name": "Leeds United vs Ipswich Town",
+    "poster": "https://static.ppvservices.st/assets/thumb/e4495cefe2cf53084972cee05e682376-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-05/lee-ips",
+    "starts_at": 1796482800,
+    "ends_at": 1796491800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-05/lee-ips"
+  },
+  {
+    "name": "Manchester United vs Coventry City",
+    "poster": "https://static.ppvservices.st/assets/thumb/07ce678de48b34ab5dacee04e37d9e2e-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-05/mun-cov",
+    "starts_at": 1796482800,
+    "ends_at": 1796491800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-05/mun-cov"
+  },
+  {
     "name": "Rayo Vallecano vs Levante",
     "poster": "https://static.ppvservices.st/assets/thumb/ec007181a6b116ae57ec68869aeea0d2-thumbnail.jpg",
     "tag": "LaLiga",
@@ -691,6 +944,39 @@
     "ends_at": 1796492700,
     "status": "upcoming",
     "page": "https://ppv.st/live/laliga/2026-12-05/ray-lev"
+  },
+  {
+    "name": "Willem II vs Feyenoord Rotterdam",
+    "poster": "https://static.ppvservices.st/assets/thumb/326102f58a867f8c0f603d2c4eeddd2b-thumbnail.jpg",
+    "tag": "Eredivisie",
+    "category": "Football",
+    "uri": "eredivisie/2026-12-05/wil-fey",
+    "starts_at": 1796484600,
+    "ends_at": 1796493600,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/eredivisie/2026-12-05/wil-fey"
+  },
+  {
+    "name": "Lille vs AJ Auxerre",
+    "poster": "https://static.ppvservices.st/assets/thumb/1b63b57d13168f75ddbb71e1ec63b064-thumbnail.jpg",
+    "tag": "Ligue 1",
+    "category": "Football",
+    "uri": "ligue1/2026-12-05/lill-aux",
+    "starts_at": 1796487300,
+    "ends_at": 1796496300,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/ligue1/2026-12-05/lill-aux"
+  },
+  {
+    "name": "Frosinone vs Inter Milan",
+    "poster": "https://static.ppvservices.st/assets/thumb/fb7fac195a0f8929331f8bdaea670237-thumbnail.jpg",
+    "tag": "Serie A",
+    "category": "Football",
+    "uri": "seriea/2026-12-05/fro-int",
+    "starts_at": 1796490000,
+    "ends_at": 1796499000,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/seriea/2026-12-05/fro-int"
   },
   {
     "name": "Villarreal vs Real Sociedad",
@@ -704,6 +990,105 @@
     "page": "https://ppv.st/live/laliga/2026-12-05/vil-rso"
   },
   {
+    "name": "Eintracht Frankfurt vs Werder Bremen",
+    "poster": "https://static.ppvservices.st/assets/thumb/67152e23b56f43b1f416ab4ef492d3ca-thumbnail.jpg",
+    "tag": "Bundesliga",
+    "category": "Football",
+    "uri": "bundesliga/2026-12-05/sge-svw",
+    "starts_at": 1796491800,
+    "ends_at": 1796500800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/bundesliga/2026-12-05/sge-svw"
+  },
+  {
+    "name": "Nottingham Forest vs Brighton & Hove Albion",
+    "poster": "https://static.ppvservices.st/assets/thumb/faf2cc2691170ec6587d74cb57c3e75c-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-05/nfo-bha",
+    "starts_at": 1796491800,
+    "ends_at": 1796500800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-05/nfo-bha"
+  },
+  {
+    "name": "Sparta Rotterdam vs NEC Nijmegen",
+    "poster": "https://static.ppvservices.st/assets/thumb/8a3c8b1b8d50d644530be64e92db8ed8-thumbnail.jpg",
+    "tag": "Eredivisie",
+    "category": "Football",
+    "uri": "eredivisie/2026-12-05/spa-nec",
+    "starts_at": 1796492700,
+    "ends_at": 1796501700,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/eredivisie/2026-12-05/spa-nec"
+  },
+  {
+    "name": "AZ Alkmaar vs PSV Eindhoven",
+    "poster": "https://static.ppvservices.st/assets/thumb/565c1d73da57f74744fdb3ccc5964567-thumbnail.jpg",
+    "tag": "Eredivisie",
+    "category": "Football",
+    "uri": "eredivisie/2026-12-05/az-psv",
+    "starts_at": 1796497200,
+    "ends_at": 1796506200,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/eredivisie/2026-12-05/az-psv"
+  },
+  {
+    "name": "Napoli vs Lecce",
+    "poster": "https://static.ppvservices.st/assets/thumb/730ad9b586d9449ef2858c88247762c0-thumbnail.jpg",
+    "tag": "Serie A",
+    "category": "Football",
+    "uri": "seriea/2026-12-05/nap-lec",
+    "starts_at": 1796499900,
+    "ends_at": 1796508900,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/seriea/2026-12-05/nap-lec"
+  },
+  {
+    "name": "AS Monaco vs Angers",
+    "poster": "https://static.ppvservices.st/assets/thumb/ab59d36c1e8568c59cb7eee0ec775271-thumbnail.jpg",
+    "tag": "Ligue 1",
+    "category": "Football",
+    "uri": "ligue1/2026-12-05/mon-ang",
+    "starts_at": 1796499900,
+    "ends_at": 1796508900,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/ligue1/2026-12-05/mon-ang"
+  },
+  {
+    "name": "Lens vs Le Havre AC",
+    "poster": "https://static.ppvservices.st/assets/thumb/1d526b873a45c7f940ddc0fc9bf687c4-thumbnail.jpg",
+    "tag": "Ligue 1",
+    "category": "Football",
+    "uri": "ligue1/2026-12-05/rcl-hac",
+    "starts_at": 1796499900,
+    "ends_at": 1796508900,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/ligue1/2026-12-05/rcl-hac"
+  },
+  {
+    "name": "Paris FC vs Le Mans",
+    "poster": "https://static.ppvservices.st/assets/thumb/7816cce0610c8f2b733399183d07e16c-thumbnail.jpg",
+    "tag": "Ligue 1",
+    "category": "Football",
+    "uri": "ligue1/2026-12-05/par-mns",
+    "starts_at": 1796499900,
+    "ends_at": 1796508900,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/ligue1/2026-12-05/par-mns"
+  },
+  {
+    "name": "Strasbourg vs Lorient",
+    "poster": "https://static.ppvservices.st/assets/thumb/491afdf963c3042edfa8b00a09060da3-thumbnail.jpg",
+    "tag": "Ligue 1",
+    "category": "Football",
+    "uri": "ligue1/2026-12-05/str-lor",
+    "starts_at": 1796499900,
+    "ends_at": 1796508900,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/ligue1/2026-12-05/str-lor"
+  },
+  {
     "name": "Barcelona vs Celta Vigo",
     "poster": "https://static.ppvservices.st/assets/thumb/baab0ccac534acf1c57f3f86328a796b-thumbnail.jpg",
     "tag": "LaLiga",
@@ -713,6 +1098,50 @@
     "ends_at": 1796509800,
     "status": "upcoming",
     "page": "https://ppv.st/live/laliga/2026-12-05/bar-cel"
+  },
+  {
+    "name": "Brentford vs Manchester City",
+    "poster": "https://static.ppvservices.st/assets/thumb/23489b01a62172fa035abc096808c8ed-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-05/bre-mci",
+    "starts_at": 1796500800,
+    "ends_at": 1796509800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-05/bre-mci"
+  },
+  {
+    "name": "Fortuna Sittard vs PEC Zwolle",
+    "poster": "https://static.ppvservices.st/assets/thumb/b1db4901e269be6d2cb3c9f067b5937a-thumbnail.jpg",
+    "tag": "Eredivisie",
+    "category": "Football",
+    "uri": "eredivisie/2026-12-05/for-pec",
+    "starts_at": 1796500800,
+    "ends_at": 1796509800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/eredivisie/2026-12-05/for-pec"
+  },
+  {
+    "name": "Heerenveen vs SC Cambuur",
+    "poster": "https://static.ppvservices.st/assets/thumb/4eea98ffffd1ebca0006cc3282f3b0ea-thumbnail.jpg",
+    "tag": "Eredivisie",
+    "category": "Football",
+    "uri": "eredivisie/2026-12-06/hee-cam",
+    "starts_at": 1796555700,
+    "ends_at": 1796564700,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/eredivisie/2026-12-06/hee-cam"
+  },
+  {
+    "name": "Genoa vs Torino",
+    "poster": "https://static.ppvservices.st/assets/thumb/5f86cb256d6c03567a9946bb9f5a7cc5-thumbnail.jpg",
+    "tag": "Serie A",
+    "category": "Football",
+    "uri": "seriea/2026-12-06/gen-tor",
+    "starts_at": 1796556600,
+    "ends_at": 1796565600,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/seriea/2026-12-06/gen-tor"
   },
   {
     "name": "Osasuna vs Elche",
@@ -726,6 +1155,83 @@
     "page": "https://ppv.st/live/laliga/2026-12-06/osa-elc"
   },
   {
+    "name": "Ajax Amsterdam vs FC Utrecht",
+    "poster": "https://static.ppvservices.st/assets/thumb/c794558347821583934588431288be2e-thumbnail.jpg",
+    "tag": "Eredivisie",
+    "category": "Football",
+    "uri": "eredivisie/2026-12-06/aja-utr",
+    "starts_at": 1796563800,
+    "ends_at": 1796572800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/eredivisie/2026-12-06/aja-utr"
+  },
+  {
+    "name": "Go Ahead Eagles vs FC Twente",
+    "poster": "https://static.ppvservices.st/assets/thumb/038fa5fedfe335c22776379075a8617b-thumbnail.jpg",
+    "tag": "Eredivisie",
+    "category": "Football",
+    "uri": "eredivisie/2026-12-06/gae-twe",
+    "starts_at": 1796563800,
+    "ends_at": 1796572800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/eredivisie/2026-12-06/gae-twe"
+  },
+  {
+    "name": "Everton vs Fulham",
+    "poster": "https://static.ppvservices.st/assets/thumb/67286dc502b5b295229d77bae58166c7-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-06/eve-ful",
+    "starts_at": 1796565600,
+    "ends_at": 1796574600,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-06/eve-ful"
+  },
+  {
+    "name": "Newcastle United vs Sunderland",
+    "poster": "https://static.ppvservices.st/assets/thumb/e4c48d036032e5e3a0d32f1e8a59e7f4-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-06/new-sun",
+    "starts_at": 1796565600,
+    "ends_at": 1796574600,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-06/new-sun"
+  },
+  {
+    "name": "Lazio vs Atalanta",
+    "poster": "https://static.ppvservices.st/assets/thumb/c9f86946f6d7ca5411f95a912de91567-thumbnail.jpg",
+    "tag": "Serie A",
+    "category": "Football",
+    "uri": "seriea/2026-12-06/laz-ata",
+    "starts_at": 1796565600,
+    "ends_at": 1796574600,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/seriea/2026-12-06/laz-ata"
+  },
+  {
+    "name": "Troyes vs Lyon",
+    "poster": "https://static.ppvservices.st/assets/thumb/e89d9253b6d06e5482836400981022b2-thumbnail.jpg",
+    "tag": "Ligue 1",
+    "category": "Football",
+    "uri": "ligue1/2026-12-06/try-lyon",
+    "starts_at": 1796565600,
+    "ends_at": 1796574600,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/ligue1/2026-12-06/try-lyon"
+  },
+  {
+    "name": "Schalke 04 vs Borussia Dortmund",
+    "poster": "https://static.ppvservices.st/assets/thumb/6ca8941af601eb90529367d8f6cbdaa4-thumbnail.jpg",
+    "tag": "Bundesliga",
+    "category": "Football",
+    "uri": "bundesliga/2026-12-06/s04-dor",
+    "starts_at": 1796567400,
+    "ends_at": 1796576400,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/bundesliga/2026-12-06/s04-dor"
+  },
+  {
     "name": "Athletic Club vs Real Madrid",
     "poster": "https://static.ppvservices.st/assets/thumb/43831e45d98f3b66c849afaa9cd7012b-thumbnail.jpg",
     "tag": "LaLiga",
@@ -735,6 +1241,61 @@
     "ends_at": 1796579100,
     "status": "upcoming",
     "page": "https://ppv.st/live/laliga/2026-12-06/ath-rma"
+  },
+  {
+    "name": "ADO Den Haag vs Excelsior",
+    "poster": "https://static.ppvservices.st/assets/thumb/250ad548b452e1a4d0ccc7b382f9c81c-thumbnail.jpg",
+    "tag": "Eredivisie",
+    "category": "Football",
+    "uri": "eredivisie/2026-12-06/ado-exc",
+    "starts_at": 1796571900,
+    "ends_at": 1796580900,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/eredivisie/2026-12-06/ado-exc"
+  },
+  {
+    "name": "Stade Rennais vs Brest",
+    "poster": "https://static.ppvservices.st/assets/thumb/ef2834dc94e1befd6796a5f0b8a3d091-thumbnail.jpg",
+    "tag": "Ligue 1",
+    "category": "Football",
+    "uri": "ligue1/2026-12-06/ren-bre",
+    "starts_at": 1796573700,
+    "ends_at": 1796582700,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/ligue1/2026-12-06/ren-bre"
+  },
+  {
+    "name": "SV Elversberg vs VfB Stuttgart",
+    "poster": "https://static.ppvservices.st/assets/thumb/1cd6e2a53faa927b67b75c3761fd65af-thumbnail.jpg",
+    "tag": "Bundesliga",
+    "category": "Football",
+    "uri": "bundesliga/2026-12-06/elv-vfb",
+    "starts_at": 1796574600,
+    "ends_at": 1796583600,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/bundesliga/2026-12-06/elv-vfb"
+  },
+  {
+    "name": "Tottenham Hotspur vs Arsenal",
+    "poster": "https://static.ppvservices.st/assets/thumb/d3a1dbf18001545c2133d62ed3029266-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-06/tot-ars",
+    "starts_at": 1796574600,
+    "ends_at": 1796583600,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/pl/2026-12-06/tot-ars"
+  },
+  {
+    "name": "Juventus vs Udinese",
+    "poster": "https://static.ppvservices.st/assets/thumb/f9054bf685c130edfc2e52da6cae980b-thumbnail.jpg",
+    "tag": "Serie A",
+    "category": "Football",
+    "uri": "seriea/2026-12-06/juv-udi",
+    "starts_at": 1796576400,
+    "ends_at": 1796585400,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/seriea/2026-12-06/juv-udi"
   },
   {
     "name": "Getafe vs Valencia",
@@ -748,6 +1309,28 @@
     "page": "https://ppv.st/live/laliga/2026-12-06/get-val"
   },
   {
+    "name": "AC Milan vs Parma",
+    "poster": "https://static.ppvservices.st/assets/thumb/01b40f30c8197afa0f210f57aaa27012-thumbnail.jpg",
+    "tag": "Serie A",
+    "category": "Football",
+    "uri": "seriea/2026-12-06/mil-par",
+    "starts_at": 1796586300,
+    "ends_at": 1796595300,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/seriea/2026-12-06/mil-par"
+  },
+  {
+    "name": "Marseille vs Nice",
+    "poster": "https://static.ppvservices.st/assets/thumb/1b75af9a792a6fa6a2895ce88014f1e4-thumbnail.jpg",
+    "tag": "Ligue 1",
+    "category": "Football",
+    "uri": "ligue1/2026-12-06/olm-nice",
+    "starts_at": 1796586300,
+    "ends_at": 1796595300,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/ligue1/2026-12-06/olm-nice"
+  },
+  {
     "name": "Atl\u00e9tico Madrid vs Real Betis",
     "poster": "https://static.ppvservices.st/assets/thumb/176b2bd2bb4d721911a734ac71d53e07-thumbnail.jpg",
     "tag": "LaLiga",
@@ -757,6 +1340,28 @@
     "ends_at": 1796596200,
     "status": "upcoming",
     "page": "https://ppv.st/live/laliga/2026-12-06/atm-bet"
+  },
+  {
+    "name": "Venezia vs Sassuolo",
+    "poster": "https://static.ppvservices.st/assets/thumb/44fe214676e46a65cede595424be2c3d-thumbnail.jpg",
+    "tag": "Serie A",
+    "category": "Football",
+    "uri": "seriea/2026-12-07/ven-sas",
+    "starts_at": 1796664600,
+    "ends_at": 1796673600,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/seriea/2026-12-07/ven-sas"
+  },
+  {
+    "name": "Fiorentina vs Cagliari",
+    "poster": "https://static.ppvservices.st/assets/thumb/5634eb7152dd24c941b46b56e64dd163-thumbnail.jpg",
+    "tag": "Serie A",
+    "category": "Football",
+    "uri": "seriea/2026-12-07/fio-cag",
+    "starts_at": 1796672700,
+    "ends_at": 1796681700,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/seriea/2026-12-07/fio-cag"
   },
   {
     "name": "Sevilla vs M\u00e1laga",
@@ -878,6 +1483,61 @@
     "ends_at": 10860,
     "status": "live",
     "page": "https://ppv.st/live/tennis-channel"
+  },
+  {
+    "name": "WWE NXT",
+    "poster": "https://static.ppvservices.st/assets/thumb/ef5595e08561ede45c52b36a0b62af76-thumbnail.jpg",
+    "tag": "Wrestling",
+    "category": "Wrestling",
+    "uri": "wwe/2026-12-01",
+    "starts_at": 1796173200,
+    "ends_at": 1796184000,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/wwe/2026-12-01"
+  },
+  {
+    "name": "AEW Wednesday Night Dynamite",
+    "poster": "https://static.ppvservices.st/assets/thumb/b406ff9100d91b9210600260350246ff-thumbnail.jpg",
+    "tag": "Wrestling",
+    "category": "Wrestling",
+    "uri": "aew/2026-12-02",
+    "starts_at": 1796259600,
+    "ends_at": 1796270400,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/aew/2026-12-02"
+  },
+  {
+    "name": "TNA Impact",
+    "poster": "https://static.ppvservices.st/assets/thumb/78f581ee61589a76f6bcdeb095f95c12-thumbnail.jpg",
+    "tag": "Wrestling",
+    "category": "Wrestling",
+    "uri": "tna/2026-12-03",
+    "starts_at": 1796349600,
+    "ends_at": 1796360400,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/tna/2026-12-03"
+  },
+  {
+    "name": "WWE Friday Night Smackdown",
+    "poster": "https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg",
+    "tag": "Wrestling",
+    "category": "Wrestling",
+    "uri": "wwe/2026-12-04",
+    "starts_at": 1796432400,
+    "ends_at": 1796443200,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/wwe/2026-12-04"
+  },
+  {
+    "name": "AEW Saturday Night Collision",
+    "poster": "https://static.ppvservices.st/assets/thumb/6e29b1bb679dd5133c85bbaadc2c4b13-thumbnail.jpg",
+    "tag": "Wrestling",
+    "category": "Wrestling",
+    "uri": "aew/2026-12-05",
+    "starts_at": 1796518800,
+    "ends_at": 1796529600,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/aew/2026-12-05"
   },
   {
     "name": "24/7 South Park",
