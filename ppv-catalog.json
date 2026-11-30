@@ -11,17 +11,6 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
-    "name": "Las Vegas Raiders vs Cleveland Browns",
-    "poster": "https://static.ppvservices.st/assets/thumb/57ce551d32ccd51ce9ad8bcccd40cdbf-thumbnail.jpg",
-    "tag": "NFL",
-    "category": "American Football",
-    "uri": "nfl/2026-11-29/lv-cle",
-    "starts_at": 1796001600,
-    "ends_at": 1796016000,
-    "status": "live",
-    "page": "https://ppv.st/live/nfl/2026-11-29/lv-cle"
-  },
-  {
     "name": "Carolina Panthers vs Tampa Bay Buccaneers",
     "poster": "https://static.ppvservices.st/assets/thumb/609df08b6db360db6a2a551e71c04c7d-thumbnail.jpg",
     "tag": "NFL",
