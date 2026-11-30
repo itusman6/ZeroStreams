@@ -528,17 +528,6 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
-    "name": "Cagliari vs AC Milan",
-    "poster": "https://static.ppvservices.st/assets/thumb/735b4ac3c0ad525e27ad794bdbf4a090-thumbnail.jpg",
-    "tag": "Serie A",
-    "category": "Football",
-    "uri": "seriea/2026-11-30/cag-mil",
-    "starts_at": 1796067900,
-    "ends_at": 1796076900,
-    "status": "live",
-    "page": "https://ppv.st/live/seriea/2026-11-30/cag-mil"
-  },
-  {
     "name": "Espanyol vs Getafe",
     "poster": "https://static.ppvservices.st/assets/thumb/a22f135898bdb59ff43fd1966f745ba1-thumbnail.jpg",
     "tag": "LaLiga",
