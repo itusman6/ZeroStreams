@@ -59,10 +59,18 @@ https://admin.formaturamaxi.com.br/nfl.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://tedesco.formaturamaxi.com.br/nfl2.m3u8
+#EXTINF:-1 tvg-id="zerostreams.68e931d18ad32f07" tvg-name="LIVE 24/7 — NFL | Seattle Seahawks vs San Francisco 49ers" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/nfl.png" group-title="NFL",LIVE 24/7 — NFL | Seattle Seahawks vs San Francisco 49ers
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://tedesco.formaturamaxi.com.br/nfl9.m3u8
 #EXTINF:-1 tvg-id="zerostreams.66216efed8e00329" tvg-name="LIVE 24/7 — NFL | Tennessee Titans vs Jacksonville Jaguars" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/nfl.png" group-title="NFL",LIVE 24/7 — NFL | Tennessee Titans vs Jacksonville Jaguars
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://tedesco.formaturamaxi.com.br/nfl5.m3u8
+#EXTINF:-1 tvg-id="zerostreams.e67d8ab62e2f541b" tvg-name="LIVE 24/7 — NFL | Washington Commanders vs Arizona Cardinals" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/nfl.png" group-title="NFL",LIVE 24/7 — NFL | Washington Commanders vs Arizona Cardinals
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://tedesco.formaturamaxi.com.br/nfl8.m3u8
 #EXTINF:-1 tvg-id="zerostreams.7ed61ed6c4d59f2d" tvg-name="LIVE 24/7 — NHL | Minnesota Wild vs Chicago Blackhawks" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/nhl.png" group-title="NHL",LIVE 24/7 — NHL | Minnesota Wild vs Chicago Blackhawks
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nhl-streams-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
@@ -195,14 +203,6 @@ https://admin2.formaturamaxi.com.br/beinhk.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-16
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin.formaturamaxi.com.br/fana2.m3u8
-#EXTINF:-1 tvg-id="zerostreams.68e931d18ad32f07" tvg-name="LIVE 2026-11-29 21:25 UTC — NFL | Seattle Seahawks vs San Francisco 49ers" tvg-logo="https://static.ppvservices.st/assets/thumb/3f4358d42d47b01aa5f053e2a98dbf61-thumbnail.jpg" group-title="NFL",LIVE 2026-11-29 21:25 UTC — NFL | Seattle Seahawks vs San Francisco 49ers
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-9
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://tedesco.formaturamaxi.com.br/nfl9.m3u8
-#EXTINF:-1 tvg-id="zerostreams.e67d8ab62e2f541b" tvg-name="LIVE 2026-11-29 21:25 UTC — NFL | Washington Commanders vs Arizona Cardinals" tvg-logo="https://static.ppvservices.st/assets/thumb/82e38bf94e63cf658788725e1d49b5b6-thumbnail.jpg" group-title="NFL",LIVE 2026-11-29 21:25 UTC — NFL | Washington Commanders vs Arizona Cardinals
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://tedesco.formaturamaxi.com.br/nfl8.m3u8
 #EXTINF:-1 tvg-id="zerostreams.9839392d458c9fcc" tvg-name="LIVE 2026-11-29 23:00 UTC — NBA | Atlanta Hawks vs New York Knicks" tvg-logo="https://static.ppvservices.st/assets/thumb/35cb7ccd2d6f6a4e50afc63579f4f923-thumbnail.jpg" group-title="NBA",LIVE 2026-11-29 23:00 UTC — NBA | Atlanta Hawks vs New York Knicks
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
@@ -219,15 +219,15 @@ https://admin2.formaturamaxi.com.br/nba8.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/nba5.m3u8
-#EXTINF:-1 tvg-id="zerostreams.79b1a2f54749aa94" tvg-name="UPCOMING 2026-11-30 01:20 UTC — NFL | Las Vegas Raiders vs Cleveland Browns — Feed 1" tvg-logo="https://static.ppvservices.st/assets/thumb/57ce551d32ccd51ce9ad8bcccd40cdbf-thumbnail.jpg" group-title="NFL",UPCOMING 2026-11-30 01:20 UTC — NFL | Las Vegas Raiders vs Cleveland Browns — Feed 1
+#EXTINF:-1 tvg-id="zerostreams.79b1a2f54749aa94" tvg-name="LIVE 2026-11-30 01:20 UTC — NFL | Las Vegas Raiders vs Cleveland Browns — Feed 1" tvg-logo="https://static.ppvservices.st/assets/thumb/57ce551d32ccd51ce9ad8bcccd40cdbf-thumbnail.jpg" group-title="NFL",LIVE 2026-11-30 01:20 UTC — NFL | Las Vegas Raiders vs Cleveland Browns — Feed 1
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-10
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/abbiecadabri.m3u8
-#EXTINF:-1 tvg-id="zerostreams.fa34ff4af3d6823b" tvg-name="UPCOMING 2026-11-30 01:20 UTC — NFL | Las Vegas Raiders vs Cleveland Browns — Feed 2" tvg-logo="https://static.ppvservices.st/assets/thumb/57ce551d32ccd51ce9ad8bcccd40cdbf-thumbnail.jpg" group-title="NFL",UPCOMING 2026-11-30 01:20 UTC — NFL | Las Vegas Raiders vs Cleveland Browns — Feed 2
+#EXTINF:-1 tvg-id="zerostreams.fa34ff4af3d6823b" tvg-name="LIVE 2026-11-30 01:20 UTC — NFL | Las Vegas Raiders vs Cleveland Browns — Feed 2" tvg-logo="https://static.ppvservices.st/assets/thumb/57ce551d32ccd51ce9ad8bcccd40cdbf-thumbnail.jpg" group-title="NFL",LIVE 2026-11-30 01:20 UTC — NFL | Las Vegas Raiders vs Cleveland Browns — Feed 2
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-10
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/nflalt.m3u8
-#EXTINF:-1 tvg-id="zerostreams.a096cec0e20f3130" tvg-name="UPCOMING 2026-11-30 01:20 UTC — NFL | Las Vegas Raiders vs Cleveland Browns — Feed 3" tvg-logo="https://static.ppvservices.st/assets/thumb/57ce551d32ccd51ce9ad8bcccd40cdbf-thumbnail.jpg" group-title="NFL",UPCOMING 2026-11-30 01:20 UTC — NFL | Las Vegas Raiders vs Cleveland Browns — Feed 3
+#EXTINF:-1 tvg-id="zerostreams.a096cec0e20f3130" tvg-name="LIVE 2026-11-30 01:20 UTC — NFL | Las Vegas Raiders vs Cleveland Browns — Feed 3" tvg-logo="https://static.ppvservices.st/assets/thumb/57ce551d32ccd51ce9ad8bcccd40cdbf-thumbnail.jpg" group-title="NFL",LIVE 2026-11-30 01:20 UTC — NFL | Las Vegas Raiders vs Cleveland Browns — Feed 3
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nfl-streams-10
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://tedesco.formaturamaxi.com.br/nfl.m3u8
