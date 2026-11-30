@@ -528,17 +528,6 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
-    "name": "Lecce vs Atalanta",
-    "poster": "https://static.ppvservices.st/assets/thumb/d82e4fbb8144264f2e594561c160ab5a-thumbnail.jpg",
-    "tag": "Serie A",
-    "category": "Football",
-    "uri": "seriea/2026-11-30/lec-ata",
-    "starts_at": 1796059800,
-    "ends_at": 1796068800,
-    "status": "live",
-    "page": "https://ppv.st/live/seriea/2026-11-30/lec-ata"
-  },
-  {
     "name": "Cagliari vs AC Milan",
     "poster": "https://static.ppvservices.st/assets/thumb/735b4ac3c0ad525e27ad794bdbf4a090-thumbnail.jpg",
     "tag": "Serie A",
@@ -557,7 +546,7 @@
     "uri": "laliga/2026-11-30/esp-get",
     "starts_at": 1796068800,
     "ends_at": 1796077800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/laliga/2026-11-30/esp-get"
   },
   {
