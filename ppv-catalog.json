@@ -271,7 +271,7 @@
     "uri": "nba/2026-11-30/okc-bkn",
     "starts_at": 1796085000,
     "ends_at": 1796095800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nba/2026-11-30/okc-bkn"
   },
   {
@@ -282,7 +282,7 @@
     "uri": "nba/2026-11-30/lal-hou",
     "starts_at": 1796085000,
     "ends_at": 1796095800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nba/2026-11-30/lal-hou"
   },
   {
@@ -1371,7 +1371,7 @@
     "uri": "nhl/2026-11-30/phi-tor",
     "starts_at": 1796085000,
     "ends_at": 1796095800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-11-30/phi-tor"
   },
   {
@@ -1382,7 +1382,7 @@
     "uri": "nhl/2026-11-30/chi-wpg",
     "starts_at": 1796085000,
     "ends_at": 1796095800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-11-30/chi-wpg"
   },
   {
