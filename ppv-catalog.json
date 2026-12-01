@@ -671,28 +671,6 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
-    "name": "Coventry City vs Ipswich Town",
-    "poster": "https://static.ppvservices.st/assets/thumb/0aeacbf2c72e7bdbef40699d2baffac1-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "pl/2026-12-01/cov-ips",
-    "starts_at": 1796155200,
-    "ends_at": 1796164200,
-    "status": "live",
-    "page": "https://ppv.st/live/pl/2026-12-01/cov-ips"
-  },
-  {
-    "name": "Inter Milan vs Genoa",
-    "poster": "https://static.ppvservices.st/assets/thumb/99e9c6e7e1d58f13ac5e1a06fd310005-thumbnail.jpg",
-    "tag": "Coppa Italia",
-    "category": "Football",
-    "uri": "coppa-italia/2026-12-01/int-gen",
-    "starts_at": 1796155200,
-    "ends_at": 1796164200,
-    "status": "live",
-    "page": "https://ppv.st/live/coppa-italia/2026-12-01/int-gen"
-  },
-  {
     "name": "United States vs Jamaica",
     "poster": "https://static.ppvservices.st/assets/thumb/5fa1368f956e843d6352c537c65c9e15-thumbnail.jpg",
     "tag": "Concacaf W Championship",
