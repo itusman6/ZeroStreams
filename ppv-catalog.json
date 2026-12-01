@@ -231,28 +231,6 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Boston Celtics vs Dallas Mavericks",
-    "poster": "https://static.ppvservices.st/assets/thumb/eea4069ae916603662051d5e72d248b7-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-11-30/bos-dal",
-    "starts_at": 1796086800,
-    "ends_at": 1796097600,
-    "status": "live",
-    "page": "https://ppv.st/live/nba/2026-11-30/bos-dal"
-  },
-  {
-    "name": "San Antonio Spurs vs Milwaukee Bucks",
-    "poster": "https://static.ppvservices.st/assets/thumb/bd7cb54fc408c4debcb249f4fce8b40f-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-11-30/sa-mil",
-    "starts_at": 1796086800,
-    "ends_at": 1796097600,
-    "status": "live",
-    "page": "https://ppv.st/live/nba/2026-11-30/sa-mil"
-  },
-  {
     "name": "New Orleans Pelicans vs Sacramento Kings",
     "poster": "https://static.ppvservices.st/assets/thumb/7012e5183ce01eab9f36175b94907574-thumbnail.jpg",
     "tag": "NBA",
