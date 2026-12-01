@@ -249,7 +249,7 @@
     "uri": "nba/2026-11-30/wsh-cha",
     "starts_at": 1796083200,
     "ends_at": 1796094000,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nba/2026-11-30/wsh-cha"
   },
   {
@@ -260,7 +260,7 @@
     "uri": "nba/2026-11-30/den-det",
     "starts_at": 1796083200,
     "ends_at": 1796094000,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nba/2026-11-30/den-det"
   },
   {
@@ -1349,7 +1349,7 @@
     "uri": "nhl/2026-11-30/car-nyr",
     "starts_at": 1796083200,
     "ends_at": 1796094000,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-11-30/car-nyr"
   },
   {
@@ -1360,7 +1360,7 @@
     "uri": "nhl/2026-11-30/cbj-pit",
     "starts_at": 1796083200,
     "ends_at": 1796094000,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-11-30/cbj-pit"
   },
   {
