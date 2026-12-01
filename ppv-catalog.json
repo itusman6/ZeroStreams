@@ -847,6 +847,17 @@
     "page": "https://ppv.st/live/eredivisie/2026-12-04/tel-gro"
   },
   {
+    "name": "Vitesse vs VVV-Venlo",
+    "poster": "https://static.ppvservices.st/assets/thumb/9f124c562a57940ddbdaf8e0196b6cde-thumbnail.jpg",
+    "tag": "Keuken Kampioen Divisie",
+    "category": "Football",
+    "uri": "keuken-kampioen-divisie/2026-12-04/vit-vvv",
+    "starts_at": 1796410800,
+    "ends_at": 1796419800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/keuken-kampioen-divisie/2026-12-04/vit-vvv"
+  },
+  {
     "name": "Bayern Munich vs SC Paderborn 07",
     "poster": "https://static.ppvservices.st/assets/thumb/2053ea9d677bb58d8cc6b417962ba103-thumbnail.jpg",
     "tag": "Bundesliga",
