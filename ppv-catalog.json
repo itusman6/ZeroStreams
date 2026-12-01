@@ -231,28 +231,6 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Washington Wizards vs Charlotte Hornets",
-    "poster": "https://static.ppvservices.st/assets/thumb/fec285d386436a7e639e3f63842e4b27-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-11-30/wsh-cha",
-    "starts_at": 1796083200,
-    "ends_at": 1796094000,
-    "status": "live",
-    "page": "https://ppv.st/live/nba/2026-11-30/wsh-cha"
-  },
-  {
-    "name": "Denver Nuggets vs Detroit Pistons",
-    "poster": "https://static.ppvservices.st/assets/thumb/17b1a9baddba721a33aa3551c71ce537-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-11-30/den-det",
-    "starts_at": 1796083200,
-    "ends_at": 1796094000,
-    "status": "live",
-    "page": "https://ppv.st/live/nba/2026-11-30/den-det"
-  },
-  {
     "name": "Oklahoma City Thunder vs Brooklyn Nets",
     "poster": "https://static.ppvservices.st/assets/thumb/e18c581f30c20dc7df6d0cb5dd75674d-thumbnail.jpg",
     "tag": "NBA",
@@ -304,7 +282,7 @@
     "uri": "nba/2026-11-30/no-sac",
     "starts_at": 1796094000,
     "ends_at": 1796104800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nba/2026-11-30/no-sac"
   },
   {
@@ -1329,28 +1307,6 @@
     "ends_at": 14400,
     "status": "live",
     "page": "https://ppv.st/live/nhl-network-29780"
-  },
-  {
-    "name": "Carolina Hurricanes vs New York Rangers",
-    "poster": "https://static.ppvservices.st/assets/thumb/40e2ec2a8323dc09937350322ae0a0f7-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-11-30/car-nyr",
-    "starts_at": 1796083200,
-    "ends_at": 1796094000,
-    "status": "live",
-    "page": "https://ppv.st/live/nhl/2026-11-30/car-nyr"
-  },
-  {
-    "name": "Columbus Blue Jackets vs Pittsburgh Penguins",
-    "poster": "https://static.ppvservices.st/assets/thumb/651f94c3870052c609f5f4151f87c1ee-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-11-30/cbj-pit",
-    "starts_at": 1796083200,
-    "ends_at": 1796094000,
-    "status": "live",
-    "page": "https://ppv.st/live/nhl/2026-11-30/cbj-pit"
   },
   {
     "name": "Philadelphia Flyers vs Toronto Maple Leafs",
