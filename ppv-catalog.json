@@ -231,17 +231,6 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Columbia Lions vs St. John's Red Storm",
-    "poster": "https://static.ppvservices.st/assets/thumb/9326518e2c6b043da47d69d977e0148b-thumbnail.jpg",
-    "tag": "College Basketball",
-    "category": "Basketball",
-    "uri": "cbb/2026-12-01/colu-sju",
-    "starts_at": 1796167800,
-    "ends_at": 1796178600,
-    "status": "live",
-    "page": "https://ppv.st/live/cbb/2026-12-01/colu-sju"
-  },
-  {
     "name": "Indiana Pacers vs Cleveland Cavaliers",
     "poster": "https://static.ppvservices.st/assets/thumb/2fa44c939705107d594694add94d4e17-thumbnail.jpg",
     "tag": "NBA",
@@ -403,7 +392,7 @@
     "uri": "cbb/2026-12-01/duke-fla",
     "starts_at": 1796178600,
     "ends_at": 1796189400,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cbb/2026-12-01/duke-fla"
   },
   {
