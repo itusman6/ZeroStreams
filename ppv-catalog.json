@@ -231,17 +231,6 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Atlanta Hawks vs Miami Heat",
-    "poster": "https://static.ppvservices.st/assets/thumb/699ef457173bd534733a1d8582e4cdcf-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-01/atl-mia",
-    "starts_at": 1796171400,
-    "ends_at": 1796182200,
-    "status": "live",
-    "page": "https://ppv.st/live/nba/2026-12-01/atl-mia"
-  },
-  {
     "name": "New York Knicks vs Chicago Bulls",
     "poster": "https://static.ppvservices.st/assets/thumb/f229ea09ea10c7dc17403f8bc6eaacee-thumbnail.jpg",
     "tag": "NBA",
@@ -1439,17 +1428,6 @@
     "ends_at": 14400,
     "status": "live",
     "page": "https://ppv.st/live/nhl-network-29780"
-  },
-  {
-    "name": "San Jose Sharks vs New Jersey Devils",
-    "poster": "https://static.ppvservices.st/assets/thumb/59c2ae9cad489d4cfa5d104bbf4e0840-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-01/sj-nj",
-    "starts_at": 1796171400,
-    "ends_at": 1796182200,
-    "status": "live",
-    "page": "https://ppv.st/live/nhl/2026-12-01/sj-nj"
   },
   {
     "name": "Colorado Avalanche vs Boston Bruins",
