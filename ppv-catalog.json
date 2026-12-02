@@ -304,7 +304,7 @@
     "uri": "nba/2026-12-01/ny-chi",
     "starts_at": 1796173200,
     "ends_at": 1796184000,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nba/2026-12-01/ny-chi"
   },
   {
@@ -315,7 +315,7 @@
     "uri": "cbb/2026-12-01/uni-ku",
     "starts_at": 1796173200,
     "ends_at": 1796184000,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cbb/2026-12-01/uni-ku"
   },
   {
@@ -326,7 +326,7 @@
     "uri": "cbb/2026-12-01/rutg-iu",
     "starts_at": 1796173200,
     "ends_at": 1796184000,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cbb/2026-12-01/rutg-iu"
   },
   {
@@ -1547,7 +1547,7 @@
     "uri": "nhl/2026-12-01/col-bos",
     "starts_at": 1796173200,
     "ends_at": 1796184000,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-12-01/col-bos"
   },
   {
@@ -1558,7 +1558,7 @@
     "uri": "nhl/2026-12-01/buf-edm",
     "starts_at": 1796173200,
     "ends_at": 1796184000,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-12-01/buf-edm"
   },
   {
@@ -1635,7 +1635,7 @@
     "uri": "wwe/2026-12-01",
     "starts_at": 1796173200,
     "ends_at": 1796184000,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/wwe/2026-12-01"
   },
   {
