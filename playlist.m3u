@@ -143,7 +143,11 @@ https://admin2.formaturamaxi.com.br/main.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/plus.m3u8
-#EXTINF:-1 tvg-id="zerostreams.942d4abcabbe1ae4" tvg-name="LIVE 2026-12-02 20:15 UTC — Soccer | Newcastle United vs Manchester United" tvg-logo="https://static.ppvservices.st/assets/thumb/3591770fe188d6b2fffd032cda97ab48-thumbnail.jpg" group-title="Soccer",LIVE 2026-12-02 20:15 UTC — Soccer | Newcastle United vs Manchester United
+#EXTINF:-1 tvg-id="zerostreams.2a5d7c3c0cf7b011" tvg-name="LIVE 2026-12-02 20:15 UTC — Soccer | Newcastle United vs Manchester United — Feed 1" tvg-logo="https://static.ppvservices.st/assets/thumb/3591770fe188d6b2fffd032cda97ab48-thumbnail.jpg" group-title="Soccer",LIVE 2026-12-02 20:15 UTC — Soccer | Newcastle United vs Manchester United — Feed 1
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-12
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin2.formaturamaxi.com.br/manunited.m3u8
+#EXTINF:-1 tvg-id="zerostreams.942d4abcabbe1ae4" tvg-name="LIVE 2026-12-02 20:15 UTC — Soccer | Newcastle United vs Manchester United — Feed 2" tvg-logo="https://static.ppvservices.st/assets/thumb/3591770fe188d6b2fffd032cda97ab48-thumbnail.jpg" group-title="Soccer",LIVE 2026-12-02 20:15 UTC — Soccer | Newcastle United vs Manchester United — Feed 2
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-12
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/nbcsn.m3u8
