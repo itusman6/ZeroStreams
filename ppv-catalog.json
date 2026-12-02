@@ -231,17 +231,6 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Toronto Raptors vs Houston Rockets",
-    "poster": "https://static.ppvservices.st/assets/thumb/f50870fb55a1aaed6c5a513aa6b42683-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-01/tor-hou",
-    "starts_at": 1796175000,
-    "ends_at": 1796185800,
-    "status": "live",
-    "page": "https://ppv.st/live/nba/2026-12-01/tor-hou"
-  },
-  {
     "name": "Los Angeles Clippers vs Phoenix Suns",
     "poster": "https://static.ppvservices.st/assets/thumb/a6f8e8d82351ac43d8465b4658bd9029-thumbnail.jpg",
     "tag": "NBA",
