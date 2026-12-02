@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-02T05:46:08.963839+00:00",
+  "updated_utc": "2026-12-02T06:01:20.296252+00:00",
   "pages": 37,
   "candidate_urls": 36,
   "live_urls": 0,
@@ -14,13 +14,13 @@
   "errors": [],
   "ppv": {
     "status": "embed-only",
-    "active_events": 144,
+    "active_events": 140,
     "direct_candidates": 0,
-    "embed_only_events": 144,
+    "embed_only_events": 140,
     "errors": []
   },
   "event_groups": 29,
-  "event_posters": 2,
+  "event_posters": 0,
   "roxie_source": "https://roxiestreams.info/",
   "roxie_attempts": [
     {
