@@ -231,17 +231,6 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Adelaide 36ers vs South East Melbourne Phoenix",
-    "poster": "https://static.ppvservices.st/assets/thumb/42d7a36ab190da9b6fb854fb7c8050ff-thumbnail.jpg",
-    "tag": "NBL",
-    "category": "Basketball",
-    "uri": "nbl/2026-12-02/adl-pnx",
-    "starts_at": 1796200200,
-    "ends_at": 1796211000,
-    "status": "live",
-    "page": "https://ppv.st/live/nbl/2026-12-02/adl-pnx"
-  },
-  {
     "name": "Minnesota Golden Gophers vs Michigan State Spartans",
     "poster": "https://static.ppvservices.st/assets/thumb/2bc70c6c8973b14f6c27ee5454179f48-thumbnail.jpg",
     "tag": "College Basketball",
