@@ -59,6 +59,14 @@ https://admin2.formaturamaxi.com.br/beines.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-10
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/tennis.m3u8
+#EXTINF:-1 tvg-id="zerostreams.e4b3569675c5bbaa" tvg-name="LIVE 24/7 — Soccer | Chelsea vs Crystal Palace — Feed 1" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Chelsea vs Crystal Palace — Feed 1
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin.formaturamaxi.com.br/chelsea.m3u8
+#EXTINF:-1 tvg-id="zerostreams.c98fe4fac613bf88" tvg-name="LIVE 24/7 — Soccer | Chelsea vs Crystal Palace — Feed 2" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Chelsea vs Crystal Palace — Feed 2
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://tedesco.formaturamaxi.com.br/chelsea.m3u8
 #EXTINF:-1 tvg-id="zerostreams.d257cc25c86c5ffb" tvg-name="LIVE 24/7 — Soccer | Cruzeiro vs Internacional" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Cruzeiro vs Internacional
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-17
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
@@ -79,6 +87,10 @@ https://admin2.formaturamaxi.com.br/betis.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-19
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin.formaturamaxi.com.br/fana3.m3u8
+#EXTINF:-1 tvg-id="zerostreams.84acbedb0f0b3118" tvg-name="LIVE 24/7 — Soccer | Hull City vs Nottingham Forest" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Hull City vs Nottingham Forest
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin2.formaturamaxi.com.br/hull.m3u8
 #EXTINF:-1 tvg-id="zerostreams.6d8296ab5cadfc3c" tvg-name="LIVE 24/7 — Soccer | Laliga — Feed 1" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Laliga — Feed 1
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
@@ -87,6 +99,18 @@ https://admin2.formaturamaxi.com.br/dep.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/espn2.m3u8
+#EXTINF:-1 tvg-id="zerostreams.142e023ed780a42c" tvg-name="LIVE 24/7 — Soccer | Liverpool vs Sunderland — Feed 1" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Liverpool vs Sunderland — Feed 1
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin2.formaturamaxi.com.br/main.m3u8
+#EXTINF:-1 tvg-id="zerostreams.4924000f8ba836ed" tvg-name="LIVE 24/7 — Soccer | Liverpool vs Sunderland — Feed 2" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Liverpool vs Sunderland — Feed 2
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin2.formaturamaxi.com.br/usa.m3u8
+#EXTINF:-1 tvg-id="zerostreams.4e783dee3ca3f0e2" tvg-name="LIVE 24/7 — Soccer | Manchester City vs Leeds United" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Manchester City vs Leeds United
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin2.formaturamaxi.com.br/plus.m3u8
 #EXTINF:-1 tvg-id="zerostreams.372b38a0441eee4e" tvg-name="LIVE 24/7 — Soccer | O'Higgins vs Colo-Colo" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | O'Higgins vs Colo-Colo
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-13
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
@@ -119,30 +143,6 @@ https://admin.formaturamaxi.com.br/afaplayen.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/primemx.m3u8
-#EXTINF:-1 tvg-id="zerostreams.e4b3569675c5bbaa" tvg-name="LIVE 2026-12-02 19:30 UTC — Soccer | Chelsea vs Crystal Palace — Feed 1" tvg-logo="https://static.ppvservices.st/assets/thumb/5711b5072387209ac8f9897aa982c1e8-thumbnail.jpg" group-title="Soccer",LIVE 2026-12-02 19:30 UTC — Soccer | Chelsea vs Crystal Palace — Feed 1
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin.formaturamaxi.com.br/chelsea.m3u8
-#EXTINF:-1 tvg-id="zerostreams.c98fe4fac613bf88" tvg-name="LIVE 2026-12-02 19:30 UTC — Soccer | Chelsea vs Crystal Palace — Feed 2" tvg-logo="https://static.ppvservices.st/assets/thumb/5711b5072387209ac8f9897aa982c1e8-thumbnail.jpg" group-title="Soccer",LIVE 2026-12-02 19:30 UTC — Soccer | Chelsea vs Crystal Palace — Feed 2
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://tedesco.formaturamaxi.com.br/chelsea.m3u8
-#EXTINF:-1 tvg-id="zerostreams.84acbedb0f0b3118" tvg-name="LIVE 2026-12-02 19:30 UTC — Soccer | Hull City vs Nottingham Forest" tvg-logo="https://static.ppvservices.st/assets/thumb/53f79c769e6935f893ec572ec72df1a8-thumbnail.jpg" group-title="Soccer",LIVE 2026-12-02 19:30 UTC — Soccer | Hull City vs Nottingham Forest
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin2.formaturamaxi.com.br/hull.m3u8
-#EXTINF:-1 tvg-id="zerostreams.142e023ed780a42c" tvg-name="LIVE 2026-12-02 19:30 UTC — Soccer | Liverpool vs Sunderland — Feed 1" tvg-logo="https://static.ppvservices.st/assets/thumb/b8b8019daf56975b24830d01aaaa69d8-thumbnail.jpg" group-title="Soccer",LIVE 2026-12-02 19:30 UTC — Soccer | Liverpool vs Sunderland — Feed 1
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin2.formaturamaxi.com.br/main.m3u8
-#EXTINF:-1 tvg-id="zerostreams.4924000f8ba836ed" tvg-name="LIVE 2026-12-02 19:30 UTC — Soccer | Liverpool vs Sunderland — Feed 2" tvg-logo="https://static.ppvservices.st/assets/thumb/b8b8019daf56975b24830d01aaaa69d8-thumbnail.jpg" group-title="Soccer",LIVE 2026-12-02 19:30 UTC — Soccer | Liverpool vs Sunderland — Feed 2
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin2.formaturamaxi.com.br/usa.m3u8
-#EXTINF:-1 tvg-id="zerostreams.4e783dee3ca3f0e2" tvg-name="LIVE 2026-12-02 19:30 UTC — Soccer | Manchester City vs Leeds United" tvg-logo="https://static.ppvservices.st/assets/thumb/3fb0d36d657b0a5e979c6bf6112dfebc-thumbnail.jpg" group-title="Soccer",LIVE 2026-12-02 19:30 UTC — Soccer | Manchester City vs Leeds United
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin2.formaturamaxi.com.br/plus.m3u8
 #EXTINF:-1 tvg-id="zerostreams.2a5d7c3c0cf7b011" tvg-name="LIVE 2026-12-02 20:15 UTC — Soccer | Newcastle United vs Manchester United — Feed 1" tvg-logo="https://static.ppvservices.st/assets/thumb/3591770fe188d6b2fffd032cda97ab48-thumbnail.jpg" group-title="Soccer",LIVE 2026-12-02 20:15 UTC — Soccer | Newcastle United vs Manchester United — Feed 1
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-12
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
