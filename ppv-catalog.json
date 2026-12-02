@@ -238,7 +238,7 @@
     "uri": "cbb/2026-12-02/minn-msu",
     "starts_at": 1796254200,
     "ends_at": 1796265000,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cbb/2026-12-02/minn-msu"
   },
   {
@@ -504,17 +504,6 @@
     "ends_at": 10800,
     "status": "live",
     "page": "https://ppv.st/live/247-fox-cricket"
-  },
-  {
-    "name": "Goal Rush",
-    "poster": "https://static.ppvservices.st/assets/thumb/38fc920f1e8474d74ae5314c519943ae-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "goal-rush-33290",
-    "starts_at": 1796239800,
-    "ends_at": 1796254200,
-    "status": "live",
-    "page": "https://ppv.st/live/goal-rush-33290"
   },
   {
     "name": "New England Revolution vs Philadelphia Union",
