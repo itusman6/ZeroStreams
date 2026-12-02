@@ -524,7 +524,7 @@
     "uri": "pl/2026-12-02/che-cry",
     "starts_at": 1796239800,
     "ends_at": 1796248800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/pl/2026-12-02/che-cry"
   },
   {
@@ -535,7 +535,7 @@
     "uri": "pl/2026-12-02/hul-nfo",
     "starts_at": 1796239800,
     "ends_at": 1796248800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/pl/2026-12-02/hul-nfo"
   },
   {
@@ -546,7 +546,7 @@
     "uri": "pl/2026-12-02/liv-sun",
     "starts_at": 1796239800,
     "ends_at": 1796248800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/pl/2026-12-02/liv-sun"
   },
   {
@@ -557,8 +557,19 @@
     "uri": "pl/2026-12-02/mci-lee",
     "starts_at": 1796239800,
     "ends_at": 1796248800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/pl/2026-12-02/mci-lee"
+  },
+  {
+    "name": "Goal Rush",
+    "poster": "https://static.ppvservices.st/assets/thumb/38fc920f1e8474d74ae5314c519943ae-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "goal-rush-33290",
+    "starts_at": 1796239800,
+    "ends_at": 1796254200,
+    "status": "live",
+    "page": "https://ppv.st/live/goal-rush-33290"
   },
   {
     "name": "AFC Bournemouth vs Brighton & Hove Albion",
