@@ -348,7 +348,7 @@
     "uri": "nba/2026-12-01/lac-phx",
     "starts_at": 1796176800,
     "ends_at": 1796187600,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nba/2026-12-01/lac-phx"
   },
   {
@@ -359,7 +359,7 @@
     "uri": "cbb/2026-12-01/tex-lou",
     "starts_at": 1796176800,
     "ends_at": 1796187600,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cbb/2026-12-01/tex-lou"
   },
   {
@@ -370,7 +370,7 @@
     "uri": "cbb/2026-12-01/nola-ariz",
     "starts_at": 1796176800,
     "ends_at": 1796187600,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cbb/2026-12-01/nola-ariz"
   },
   {
@@ -381,7 +381,7 @@
     "uri": "cbb/2026-12-01/wake-lsu",
     "starts_at": 1796176800,
     "ends_at": 1796187600,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cbb/2026-12-01/wake-lsu"
   },
   {
@@ -392,7 +392,7 @@
     "uri": "cbb/2026-12-01/miss-vt",
     "starts_at": 1796176800,
     "ends_at": 1796187600,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cbb/2026-12-01/miss-vt"
   },
   {
