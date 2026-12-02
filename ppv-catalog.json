@@ -231,39 +231,6 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "New York Knicks vs Chicago Bulls",
-    "poster": "https://static.ppvservices.st/assets/thumb/f229ea09ea10c7dc17403f8bc6eaacee-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-01/ny-chi",
-    "starts_at": 1796173200,
-    "ends_at": 1796184000,
-    "status": "live",
-    "page": "https://ppv.st/live/nba/2026-12-01/ny-chi"
-  },
-  {
-    "name": "Northern Iowa Panthers vs Kansas Jayhawks",
-    "poster": "https://static.ppvservices.st/assets/thumb/b777d7c4c8b99781179cb6edd7f602ed-thumbnail.jpg",
-    "tag": "College Basketball",
-    "category": "Basketball",
-    "uri": "cbb/2026-12-01/uni-ku",
-    "starts_at": 1796173200,
-    "ends_at": 1796184000,
-    "status": "live",
-    "page": "https://ppv.st/live/cbb/2026-12-01/uni-ku"
-  },
-  {
-    "name": "Rutgers Scarlet Knights vs Indiana Hoosiers",
-    "poster": "https://static.ppvservices.st/assets/thumb/481ffeda4c4d95151761926c92f7f606-thumbnail.jpg",
-    "tag": "College Basketball",
-    "category": "Basketball",
-    "uri": "cbb/2026-12-01/rutg-iu",
-    "starts_at": 1796173200,
-    "ends_at": 1796184000,
-    "status": "live",
-    "page": "https://ppv.st/live/cbb/2026-12-01/rutg-iu"
-  },
-  {
     "name": "Toronto Raptors vs Houston Rockets",
     "poster": "https://static.ppvservices.st/assets/thumb/f50870fb55a1aaed6c5a513aa6b42683-thumbnail.jpg",
     "tag": "NBA",
@@ -370,7 +337,7 @@
     "uri": "nba/2026-12-01/min-por",
     "starts_at": 1796184000,
     "ends_at": 1796194800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nba/2026-12-01/min-por"
   },
   {
@@ -603,17 +570,6 @@
     "ends_at": 10800,
     "status": "live",
     "page": "https://ppv.st/live/247-fox-cricket"
-  },
-  {
-    "name": "United States vs Jamaica",
-    "poster": "https://static.ppvservices.st/assets/thumb/5fa1368f956e843d6352c537c65c9e15-thumbnail.jpg",
-    "tag": "Concacaf W Championship",
-    "category": "Football",
-    "uri": "concacaf-w-championship/2026-12-02/usa-jam",
-    "starts_at": 1796175000,
-    "ends_at": 1796184000,
-    "status": "live",
-    "page": "https://ppv.st/live/concacaf-w-championship/2026-12-02/usa-jam"
   },
   {
     "name": "Real Sociedad vs Real Madrid",
@@ -1430,28 +1386,6 @@
     "page": "https://ppv.st/live/nhl-network-29780"
   },
   {
-    "name": "Colorado Avalanche vs Boston Bruins",
-    "poster": "https://static.ppvservices.st/assets/thumb/ecc1493fd4e559367e7b492d83512878-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-01/col-bos",
-    "starts_at": 1796173200,
-    "ends_at": 1796184000,
-    "status": "live",
-    "page": "https://ppv.st/live/nhl/2026-12-01/col-bos"
-  },
-  {
-    "name": "Buffalo Sabres vs Edmonton Oilers",
-    "poster": "https://static.ppvservices.st/assets/thumb/b2558ce5560a026bf67e3b79ce7b9ec7-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-01/buf-edm",
-    "starts_at": 1796173200,
-    "ends_at": 1796184000,
-    "status": "live",
-    "page": "https://ppv.st/live/nhl/2026-12-01/buf-edm"
-  },
-  {
     "name": "Dallas Stars vs Seattle Kraken",
     "poster": "https://static.ppvservices.st/assets/thumb/f85b10e03dbfc62b056c4a51f86e84d2-thumbnail.jpg",
     "tag": "NHL",
@@ -1516,17 +1450,6 @@
     "ends_at": 10860,
     "status": "live",
     "page": "https://ppv.st/live/tennis-channel"
-  },
-  {
-    "name": "WWE NXT",
-    "poster": "https://static.ppvservices.st/assets/thumb/ef5595e08561ede45c52b36a0b62af76-thumbnail.jpg",
-    "tag": "Wrestling",
-    "category": "Wrestling",
-    "uri": "wwe/2026-12-01",
-    "starts_at": 1796173200,
-    "ends_at": 1796184000,
-    "status": "live",
-    "page": "https://ppv.st/live/wwe/2026-12-01"
   },
   {
     "name": "AEW Wednesday Night Dynamite",
