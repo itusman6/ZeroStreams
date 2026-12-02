@@ -1364,17 +1364,6 @@
     "page": "https://ppv.st/live/nhl-network-29780"
   },
   {
-    "name": "Dallas Stars vs Seattle Kraken",
-    "poster": "https://static.ppvservices.st/assets/thumb/f85b10e03dbfc62b056c4a51f86e84d2-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-01/dal-sea",
-    "starts_at": 1796179200,
-    "ends_at": 1796190000,
-    "status": "live",
-    "page": "https://ppv.st/live/nhl/2026-12-01/dal-sea"
-  },
-  {
     "name": "Minnesota Wild vs Anaheim Ducks",
     "poster": "https://static.ppvservices.st/assets/thumb/a25ff3cd2e7cdc49229b1f1b3654b840-thumbnail.jpg",
     "tag": "NHL",
