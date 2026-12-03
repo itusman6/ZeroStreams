@@ -363,17 +363,6 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
-    "name": "Tottenham Hotspur vs Fulham",
-    "poster": "https://static.ppvservices.st/assets/thumb/9253c50455f9223a9ec0c8334c82e3b7-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "pl/2026-12-03/tot-ful",
-    "starts_at": 1796328000,
-    "ends_at": 1796337000,
-    "status": "live",
-    "page": "https://ppv.st/live/pl/2026-12-03/tot-ful"
-  },
-  {
     "name": "Telstar vs FC Groningen",
     "poster": "https://static.ppvservices.st/assets/thumb/e200ce2632a70f28e02ca98d468c4062-thumbnail.jpg",
     "tag": "Eredivisie",
