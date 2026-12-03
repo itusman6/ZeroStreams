@@ -231,17 +231,6 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Sacramento Kings vs Phoenix Suns",
-    "poster": "https://static.ppvservices.st/assets/thumb/930aa102b79e1f08504276eb74283f03-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-02/sac-phx",
-    "starts_at": 1796263200,
-    "ends_at": 1796274000,
-    "status": "live",
-    "page": "https://ppv.st/live/nba/2026-12-02/sac-phx"
-  },
-  {
     "name": "Alabama Crimson Tide vs Miami Hurricanes",
     "poster": "https://static.ppvservices.st/assets/thumb/08ed39fd2b882d077cf600858404a107-thumbnail.jpg",
     "tag": "College Basketball",
@@ -328,6 +317,72 @@
     "ends_at": 1796364000,
     "status": "upcoming",
     "page": "https://ppv.st/live/nba/2026-12-03/utah-por"
+  },
+  {
+    "name": "New Zealand Breakers vs Melbourne United",
+    "poster": "https://static.ppvservices.st/assets/thumb/2d8e89d410c38f7cb62e249bd1e3e488-thumbnail.jpg",
+    "tag": "NBL",
+    "category": "Basketball",
+    "uri": "nbl/2026-12-04/nzl-mel",
+    "starts_at": 1796365800,
+    "ends_at": 1796376600,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nbl/2026-12-04/nzl-mel"
+  },
+  {
+    "name": "Illawarra Hawks vs Sydney Kings",
+    "poster": "https://static.ppvservices.st/assets/thumb/158910895bad35a6626182e0ab01d626-thumbnail.jpg",
+    "tag": "NBL",
+    "category": "Basketball",
+    "uri": "nbl/2026-12-04/hwk-syd",
+    "starts_at": 1796373000,
+    "ends_at": 1796383800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nbl/2026-12-04/hwk-syd"
+  },
+  {
+    "name": "Philadelphia 76ers vs Atlanta Hawks",
+    "poster": "https://static.ppvservices.st/assets/thumb/0484991b4fa2b00731d0902286b236a1-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-04/phi-atl",
+    "starts_at": 1796428800,
+    "ends_at": 1796439600,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nba/2026-12-04/phi-atl"
+  },
+  {
+    "name": "UConn Huskies vs Illinois Fighting Illini",
+    "poster": "https://static.ppvservices.st/assets/thumb/622628e264c593fece5afb3e417035c9-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-04/conn-ill",
+    "starts_at": 1796428800,
+    "ends_at": 1796439600,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/cbb/2026-12-04/conn-ill"
+  },
+  {
+    "name": "Harvard Crimson vs Duke Blue Devils",
+    "poster": "https://static.ppvservices.st/assets/thumb/9171074a38dd4234c95cb4f5cea5bbe0-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-04/harv-duke",
+    "starts_at": 1796428800,
+    "ends_at": 1796439600,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/cbb/2026-12-04/harv-duke"
+  },
+  {
+    "name": "San Antonio Spurs vs Dallas Mavericks",
+    "poster": "https://static.ppvservices.st/assets/thumb/099c013aafb0f83b764db732044e6f30-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-04/sa-dal",
+    "starts_at": 1796437800,
+    "ends_at": 1796448600,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nba/2026-12-04/sa-dal"
   },
   {
     "name": "Willow",
@@ -1032,6 +1087,138 @@
     "ends_at": 1796275800,
     "status": "live",
     "page": "https://ppv.st/live/nhl/2026-12-02/wpg-uta"
+  },
+  {
+    "name": "Florida Panthers vs Toronto Maple Leafs",
+    "poster": "https://static.ppvservices.st/assets/thumb/15b8c5ccee3c078d765025b684ae6deb-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-03/fla-tor",
+    "starts_at": 1796342400,
+    "ends_at": 1796353200,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nhl/2026-12-03/fla-tor"
+  },
+  {
+    "name": "New Jersey Devils vs Ottawa Senators",
+    "poster": "https://static.ppvservices.st/assets/thumb/f47285c81619dfb1eafe04bbbf9b0314-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-03/nj-ott",
+    "starts_at": 1796342400,
+    "ends_at": 1796353200,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nhl/2026-12-03/nj-ott"
+  },
+  {
+    "name": "Colorado Avalanche vs Detroit Red Wings",
+    "poster": "https://static.ppvservices.st/assets/thumb/77552b8a5f4e957f3084dd0987bffe11-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-03/col-det",
+    "starts_at": 1796342400,
+    "ends_at": 1796353200,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nhl/2026-12-03/col-det"
+  },
+  {
+    "name": "San Jose Sharks vs New York Rangers",
+    "poster": "https://static.ppvservices.st/assets/thumb/3dd889a6254f7ea9cfcbe56c63ac9b93-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-03/sj-nyr",
+    "starts_at": 1796342400,
+    "ends_at": 1796353200,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nhl/2026-12-03/sj-nyr"
+  },
+  {
+    "name": "Columbus Blue Jackets vs Carolina Hurricanes",
+    "poster": "https://static.ppvservices.st/assets/thumb/043b620ece9653cec66050fa960445b5-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-03/cbj-car",
+    "starts_at": 1796342400,
+    "ends_at": 1796353200,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nhl/2026-12-03/cbj-car"
+  },
+  {
+    "name": "New York Islanders vs Philadelphia Flyers",
+    "poster": "https://static.ppvservices.st/assets/thumb/7a0cf2fcfb7eed3dfa653be027c4743f-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-03/nyi-phi",
+    "starts_at": 1796344200,
+    "ends_at": 1796355000,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nhl/2026-12-03/nyi-phi"
+  },
+  {
+    "name": "Chicago Blackhawks vs Nashville Predators",
+    "poster": "https://static.ppvservices.st/assets/thumb/eca3c27a92991766fe1c12099c417592-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-03/chi-nsh",
+    "starts_at": 1796346000,
+    "ends_at": 1796356800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nhl/2026-12-03/chi-nsh"
+  },
+  {
+    "name": "Buffalo Sabres vs Calgary Flames",
+    "poster": "https://static.ppvservices.st/assets/thumb/973639d88b4b57b1f4fca66bfaf6db58-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-03/buf-cgy",
+    "starts_at": 1796346000,
+    "ends_at": 1796356800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nhl/2026-12-03/buf-cgy"
+  },
+  {
+    "name": "Washington Capitals vs Edmonton Oilers",
+    "poster": "https://static.ppvservices.st/assets/thumb/c4ab4b7af7005307e889e2ee2a58fc65-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-03/wsh-edm",
+    "starts_at": 1796346000,
+    "ends_at": 1796356800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nhl/2026-12-03/wsh-edm"
+  },
+  {
+    "name": "Dallas Stars vs Seattle Kraken",
+    "poster": "https://static.ppvservices.st/assets/thumb/f85b10e03dbfc62b056c4a51f86e84d2-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-03/dal-sea",
+    "starts_at": 1796353200,
+    "ends_at": 1796364000,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nhl/2026-12-03/dal-sea"
+  },
+  {
+    "name": "Utah Mammoth vs Vegas Golden Knights",
+    "poster": "https://static.ppvservices.st/assets/thumb/034b62c895fc45295c8bc22189b49fac-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-03/uta-vgk",
+    "starts_at": 1796353200,
+    "ends_at": 1796364000,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nhl/2026-12-03/uta-vgk"
+  },
+  {
+    "name": "Minnesota Wild vs Los Angeles Kings",
+    "poster": "https://static.ppvservices.st/assets/thumb/635a63987a47a16c22fa9075cb5fa42c-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-03/min-la",
+    "starts_at": 1796353200,
+    "ends_at": 1796364000,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nhl/2026-12-03/min-la"
   },
   {
     "name": "Kill Tony LIVE New Year's Eve 2026",
