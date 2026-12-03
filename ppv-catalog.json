@@ -231,17 +231,6 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Ohio State Buckeyes vs Nebraska Cornhuskers",
-    "poster": "https://static.ppvservices.st/assets/thumb/8770549ad259204609060724550ec4b4-thumbnail.jpg",
-    "tag": "College Basketball",
-    "category": "Basketball",
-    "uri": "cbb/2026-12-02/osu-neb",
-    "starts_at": 1796261400,
-    "ends_at": 1796272200,
-    "status": "live",
-    "page": "https://ppv.st/live/cbb/2026-12-02/osu-neb"
-  },
-  {
     "name": "Sacramento Kings vs Phoenix Suns",
     "poster": "https://static.ppvservices.st/assets/thumb/930aa102b79e1f08504276eb74283f03-thumbnail.jpg",
     "tag": "NBA",
