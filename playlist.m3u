@@ -23,10 +23,6 @@ https://tedesco.formaturamaxi.com.br/fs1.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/f1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/f1.m3u8
-#EXTINF:-1 tvg-id="zerostreams.d0502e525e8137ca" tvg-name="LIVE 24/7 — Shared Channels | FANA2 — Shared Feed" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/live.png" group-title="Shared Channels",LIVE 24/7 — Shared Channels | FANA2 — Shared Feed
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-15
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin.formaturamaxi.com.br/fana2.m3u8
 #EXTINF:-1 tvg-id="zerostreams.5456acf3548e5520" tvg-name="LIVE 24/7 — Shared Channels | TUDNMX — Shared Feed" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/live.png" group-title="Shared Channels",LIVE 24/7 — Shared Channels | TUDNMX — Shared Feed
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-25
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
@@ -35,6 +31,14 @@ https://admin2.formaturamaxi.com.br/tudnmx.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-11
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/arsenal.m3u8
+#EXTINF:-1 tvg-id="zerostreams.d0502e525e8137ca" tvg-name="LIVE 24/7 — Soccer | Athletico-PR vs São Paulo" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Athletico-PR vs São Paulo
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-15
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin.formaturamaxi.com.br/fana2.m3u8
+#EXTINF:-1 tvg-id="zerostreams.8e2d0cc056e1a708" tvg-name="LIVE 24/7 — Soccer | Bahia vs Atlético Mineiro" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Bahia vs Atlético Mineiro
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-16
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin.formaturamaxi.com.br/fana3.m3u8
 #EXTINF:-1 tvg-id="zerostreams.6a25493183c8de1e" tvg-name="LIVE 24/7 — Soccer | Boca Juniors vs Platense" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Boca Juniors vs Platense
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-14
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
@@ -51,10 +55,10 @@ https://admin.formaturamaxi.com.br/chelsea.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://tedesco.formaturamaxi.com.br/chelsea.m3u8
-#EXTINF:-1 tvg-id="zerostreams.d257cc25c86c5ffb" tvg-name="LIVE 24/7 — Soccer | Cruzeiro vs Internacional" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Cruzeiro vs Internacional
+#EXTINF:-1 tvg-id="zerostreams.37de930a47e8e34c" tvg-name="LIVE 24/7 — Soccer | Cruzeiro vs Internacional" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Cruzeiro vs Internacional
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-17
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin2.formaturamaxi.com.br/bein.m3u8
+https://admin.formaturamaxi.com.br/fana4.m3u8
 #EXTINF:-1 tvg-id="zerostreams.d102cea486f0b351" tvg-name="LIVE 24/7 — Soccer | DFK Pokal" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | DFK Pokal
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
@@ -63,14 +67,14 @@ https://admin2.formaturamaxi.com.br/dortmund.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/prem.m3u8
-#EXTINF:-1 tvg-id="zerostreams.a285afdc9c8952f2" tvg-name="LIVE 24/7 — Soccer | Flamengo vs Chapecoense" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Flamengo vs Chapecoense
+#EXTINF:-1 tvg-id="zerostreams.367d9bd8a8f87394" tvg-name="LIVE 24/7 — Soccer | Flamengo vs Chapecoense" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Flamengo vs Chapecoense
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-18
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin2.formaturamaxi.com.br/betis.m3u8
-#EXTINF:-1 tvg-id="zerostreams.8e2d0cc056e1a708" tvg-name="LIVE 24/7 — Soccer | Grêmio vs Mirassol" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Grêmio vs Mirassol
+https://admin.formaturamaxi.com.br/fana5.m3u8
+#EXTINF:-1 tvg-id="zerostreams.ec275171173b698c" tvg-name="LIVE 24/7 — Soccer | Grêmio vs Mirassol" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Grêmio vs Mirassol
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-19
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin.formaturamaxi.com.br/fana3.m3u8
+https://admin.formaturamaxi.com.br/fana6.m3u8
 #EXTINF:-1 tvg-id="zerostreams.84acbedb0f0b3118" tvg-name="LIVE 24/7 — Soccer | Hull City vs Nottingham Forest" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Hull City vs Nottingham Forest
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
@@ -111,42 +115,34 @@ https://admin2.formaturamaxi.com.br/colo.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-27
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/concacafw.m3u8
-#EXTINF:-1 tvg-id="zerostreams.367d9bd8a8f87394" tvg-name="LIVE 24/7 — Soccer | Palmeiras vs Coritiba" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Palmeiras vs Coritiba
+#EXTINF:-1 tvg-id="zerostreams.f8171f48a47f9f64" tvg-name="LIVE 24/7 — Soccer | Palmeiras vs Coritiba" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Palmeiras vs Coritiba
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-21
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin.formaturamaxi.com.br/fana5.m3u8
-#EXTINF:-1 tvg-id="zerostreams.37de930a47e8e34c" tvg-name="LIVE 24/7 — Soccer | RB Bragantino vs Fluminense" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | RB Bragantino vs Fluminense
+https://admin.formaturamaxi.com.br/fana8.m3u8
+#EXTINF:-1 tvg-id="zerostreams.ae5aec7eb2c754f7" tvg-name="LIVE 24/7 — Soccer | RB Bragantino vs Fluminense" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | RB Bragantino vs Fluminense
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-20
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin.formaturamaxi.com.br/fana4.m3u8
-#EXTINF:-1 tvg-id="zerostreams.ec275171173b698c" tvg-name="LIVE 24/7 — Soccer | Remo vs Corinthians" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Remo vs Corinthians
+https://admin.formaturamaxi.com.br/fana7.m3u8
+#EXTINF:-1 tvg-id="zerostreams.b610766e3a7bd54f" tvg-name="LIVE 24/7 — Soccer | Remo vs Corinthians" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Remo vs Corinthians
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-22
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin.formaturamaxi.com.br/fana6.m3u8
-#EXTINF:-1 tvg-id="zerostreams.48e77db427b76c2b" tvg-name="LIVE 24/7 — Soccer | Santos vs Botafogo — Feed 1" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Santos vs Botafogo — Feed 1
+https://admin.formaturamaxi.com.br/fana9.m3u8
+#EXTINF:-1 tvg-id="zerostreams.4579a9e6c430657d" tvg-name="LIVE 24/7 — Soccer | Santos vs Botafogo" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Santos vs Botafogo
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-23
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin.formaturamaxi.com.br/afaplay.m3u8
-#EXTINF:-1 tvg-id="zerostreams.1e49b3ae27b34735" tvg-name="LIVE 24/7 — Soccer | Santos vs Botafogo — Feed 2" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Santos vs Botafogo — Feed 2
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-23
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin.formaturamaxi.com.br/afaplayen.m3u8
-#EXTINF:-1 tvg-id="zerostreams.de7e2c357a74868c" tvg-name="LIVE 24/7 — Soccer | Santos vs Botafogo — Feed 3" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Santos vs Botafogo — Feed 3
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-23
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin2.formaturamaxi.com.br/sportdigital.m3u8
-#EXTINF:-1 tvg-id="zerostreams.03c1085c1c27707e" tvg-name="LIVE 24/7 — Soccer | Vasco Da Gama vs Vitória" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Vasco Da Gama vs Vitória
+https://admin.formaturamaxi.com.br/fana10.m3u8
+#EXTINF:-1 tvg-id="zerostreams.4b35e1a9c684ead6" tvg-name="LIVE 24/7 — Soccer | Vasco Da Gama vs Vitória" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Vasco Da Gama vs Vitória
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin2.formaturamaxi.com.br/primemx.m3u8
-#EXTINF:-1 tvg-id="zerostreams.69f82e9ce08bb5a8" tvg-name="UPCOMING 2026-12-03 00:00 UTC — NBA | Denver Nuggets vs Philadelphia 76ers" tvg-logo="https://static.ppvservices.st/assets/thumb/90f8e511b5ca1b8ac295eafe3923c3bc-thumbnail.jpg" group-title="NBA",UPCOMING 2026-12-03 00:00 UTC — NBA | Denver Nuggets vs Philadelphia 76ers
+https://admin.formaturamaxi.com.br/fana11.m3u8
+#EXTINF:-1 tvg-id="zerostreams.69f82e9ce08bb5a8" tvg-name="LIVE 2026-12-03 00:00 UTC — NBA | Denver Nuggets vs Philadelphia 76ers" tvg-logo="https://static.ppvservices.st/assets/thumb/90f8e511b5ca1b8ac295eafe3923c3bc-thumbnail.jpg" group-title="NBA",LIVE 2026-12-03 00:00 UTC — NBA | Denver Nuggets vs Philadelphia 76ers
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/nba2.m3u8
-#EXTINF:-1 tvg-id="zerostreams.e603721945607098" tvg-name="UPCOMING 2026-12-03 00:00 UTC — NBA | Memphis Grizzlies vs Detroit Pistons" tvg-logo="https://static.ppvservices.st/assets/thumb/df1c131767b9629bfe948de0bdc5bddd-thumbnail.jpg" group-title="NBA",UPCOMING 2026-12-03 00:00 UTC — NBA | Memphis Grizzlies vs Detroit Pistons
+#EXTINF:-1 tvg-id="zerostreams.90a795ca6ab5621b" tvg-name="LIVE 2026-12-03 00:00 UTC — NBA | Memphis Grizzlies vs Detroit Pistons" tvg-logo="https://static.ppvservices.st/assets/thumb/df1c131767b9629bfe948de0bdc5bddd-thumbnail.jpg" group-title="NBA",LIVE 2026-12-03 00:00 UTC — NBA | Memphis Grizzlies vs Detroit Pistons
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin2.formaturamaxi.com.br/nba.m3u8
+https://tedesco.formaturamaxi.com.br/nba.m3u8
 #EXTINF:-1 tvg-id="zerostreams.a96973e26e41e7e4" tvg-name="UPCOMING 2026-12-03 00:30 UTC — NBA | Charlotte Hornets vs Boston Celtics" tvg-logo="https://static.ppvservices.st/assets/thumb/5be0c7ce57acd14d104ba87659894b18-thumbnail.jpg" group-title="NBA",UPCOMING 2026-12-03 00:30 UTC — NBA | Charlotte Hornets vs Boston Celtics
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
@@ -195,7 +191,3 @@ https://admin2.formaturamaxi.com.br/nba10.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nhl-streams-3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://tedesco.formaturamaxi.com.br/nhl3.m3u8
-#EXTINF:-1 tvg-id="zerostreams.d852b5a7042a7b36" tvg-name="UPCOMING 2026-12-03 03:30 UTC — NBA | Minnesota Timberwolves vs Los Angeles Clippers" tvg-logo="https://static.ppvservices.st/assets/thumb/3b76b0b4d4b5c9ad356d40dd8116e82c-thumbnail.jpg" group-title="NBA",UPCOMING 2026-12-03 03:30 UTC — NBA | Minnesota Timberwolves vs Los Angeles Clippers
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-11
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin2.formaturamaxi.com.br/nba11.m3u8
