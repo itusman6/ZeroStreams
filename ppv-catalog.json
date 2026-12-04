@@ -249,7 +249,7 @@
     "uri": "nba/2026-12-03/wsh-mia",
     "starts_at": 1796344200,
     "ends_at": 1796355000,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nba/2026-12-03/wsh-mia"
   },
   {
@@ -1074,7 +1074,7 @@
     "uri": "nhl/2026-12-03/nyi-phi",
     "starts_at": 1796344200,
     "ends_at": 1796355000,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-12-03/nyi-phi"
   },
   {
