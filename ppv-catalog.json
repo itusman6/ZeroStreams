@@ -462,17 +462,6 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
-    "name": "Bayern Munich vs SC Paderborn 07",
-    "poster": "https://static.ppvservices.st/assets/thumb/2053ea9d677bb58d8cc6b417962ba103-thumbnail.jpg",
-    "tag": "Bundesliga",
-    "category": "Football",
-    "uri": "bundesliga/2026-12-04/bay-scp",
-    "starts_at": 1796412600,
-    "ends_at": 1796421600,
-    "status": "live",
-    "page": "https://ppv.st/live/bundesliga/2026-12-04/bay-scp"
-  },
-  {
     "name": "Bologna vs AS Roma",
     "poster": "https://static.ppvservices.st/assets/thumb/bedf7631f51f3562da6653e22d54fed3-thumbnail.jpg",
     "tag": "Serie A",
