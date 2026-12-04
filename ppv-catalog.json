@@ -308,6 +308,182 @@
     "page": "https://ppv.st/live/nba/2026-12-04/sa-dal"
   },
   {
+    "name": "Cairns Taipans vs South East Melbourne Phoenix",
+    "poster": "https://static.ppvservices.st/assets/thumb/66810d9a275fc3627ea6c42a5338a011-thumbnail.jpg",
+    "tag": "NBL",
+    "category": "Basketball",
+    "uri": "nbl/2026-12-05/cns-pnx",
+    "starts_at": 1796452200,
+    "ends_at": 1796463000,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nbl/2026-12-05/cns-pnx"
+  },
+  {
+    "name": "Adelaide 36ers vs Tasmania JackJumpers",
+    "poster": "https://static.ppvservices.st/assets/thumb/e54113568595308d4d53de736f3fc012-thumbnail.jpg",
+    "tag": "NBL",
+    "category": "Basketball",
+    "uri": "nbl/2026-12-05/adl-tas",
+    "starts_at": 1796459400,
+    "ends_at": 1796470200,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nbl/2026-12-05/adl-tas"
+  },
+  {
+    "name": "Arizona Wildcats vs St. John's Red Storm",
+    "poster": "https://static.ppvservices.st/assets/thumb/7050d2aec03a37e8f98981bb1cf2f28f-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-05/ariz-sju",
+    "starts_at": 1796490000,
+    "ends_at": 1796500800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/cbb/2026-12-05/ariz-sju"
+  },
+  {
+    "name": "Louisville Cardinals vs Michigan Wolverines",
+    "poster": "https://static.ppvservices.st/assets/thumb/c09deafb2618e6966dd5d8f6be5b523d-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-05/lou-mich",
+    "starts_at": 1796490000,
+    "ends_at": 1796500800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/cbb/2026-12-05/lou-mich"
+  },
+  {
+    "name": "Nebraska Cornhuskers vs Creighton Bluejays",
+    "poster": "https://static.ppvservices.st/assets/thumb/f082e885dd0af8468ab71f64252e7f21-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-05/neb-crei",
+    "starts_at": 1796493600,
+    "ends_at": 1796504400,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/cbb/2026-12-05/neb-crei"
+  },
+  {
+    "name": "Hofstra Pride vs LSU Tigers",
+    "poster": "https://static.ppvservices.st/assets/thumb/8389473ba311b95a11788890b728b8d3-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-05/hof-lsu",
+    "starts_at": 1796497200,
+    "ends_at": 1796508000,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/cbb/2026-12-05/hof-lsu"
+  },
+  {
+    "name": "Drake Bulldogs vs Michigan State Spartans",
+    "poster": "https://static.ppvservices.st/assets/thumb/4c394808f844c631d02e8ae832ca1d9f-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-05/drke-msu",
+    "starts_at": 1796499000,
+    "ends_at": 1796509800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/cbb/2026-12-05/drke-msu"
+  },
+  {
+    "name": "Tarleton State Texans vs Pittsburgh Panthers",
+    "poster": "https://static.ppvservices.st/assets/thumb/95c055d8ab5e88704fba8427368127c8-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-05/tar-pitt",
+    "starts_at": 1796500800,
+    "ends_at": 1796511600,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/cbb/2026-12-05/tar-pitt"
+  },
+  {
+    "name": "Northwestern Wildcats vs BYU Cougars",
+    "poster": "https://static.ppvservices.st/assets/thumb/16bdddd140336f412ccd9061a92541f7-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-05/nu-byu",
+    "starts_at": 1796504400,
+    "ends_at": 1796515200,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/cbb/2026-12-05/nu-byu"
+  },
+  {
+    "name": "USC Trojans vs Oregon Ducks",
+    "poster": "https://static.ppvservices.st/assets/thumb/e2807373b301f9dfaf46fdbb675e10e7-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-05/usc-ore",
+    "starts_at": 1796504400,
+    "ends_at": 1796515200,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/cbb/2026-12-05/usc-ore"
+  },
+  {
+    "name": "Stetson Hatters vs Miami Hurricanes",
+    "poster": "https://static.ppvservices.st/assets/thumb/874dc119d03bc92260ff2818f449b0d3-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-05/stet-mia",
+    "starts_at": 1796508000,
+    "ends_at": 1796518800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/cbb/2026-12-05/stet-mia"
+  },
+  {
+    "name": "Texas State Bobcats vs Houston Cougars",
+    "poster": "https://static.ppvservices.st/assets/thumb/643c229e8479a89a689ba7a0e263ca4f-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-05/txst-hou",
+    "starts_at": 1796509800,
+    "ends_at": 1796520600,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/cbb/2026-12-05/txst-hou"
+  },
+  {
+    "name": "Boston Celtics vs Detroit Pistons",
+    "poster": "https://static.ppvservices.st/assets/thumb/cb49517d34d8b1028bbb732c025ef540-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-05/bos-det",
+    "starts_at": 1796517000,
+    "ends_at": 1796527800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nba/2026-12-05/bos-det"
+  },
+  {
+    "name": "Memphis Grizzlies vs Portland Trail Blazers",
+    "poster": "https://static.ppvservices.st/assets/thumb/fe7311a7c00d0465667b53a9f7fd3bf3-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-05/mem-por",
+    "starts_at": 1796526000,
+    "ends_at": 1796536800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nba/2026-12-05/mem-por"
+  },
+  {
+    "name": "Melbourne United vs Brisbane Bullets",
+    "poster": "https://static.ppvservices.st/assets/thumb/0ef0c269f8c8e2da7252b29e2932d128-thumbnail.jpg",
+    "tag": "NBL",
+    "category": "Basketball",
+    "uri": "nbl/2026-12-06/mel-bri",
+    "starts_at": 1796529600,
+    "ends_at": 1796540400,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nbl/2026-12-06/mel-bri"
+  },
+  {
+    "name": "Gonzaga Bulldogs vs UCLA Bruins",
+    "poster": "https://static.ppvservices.st/assets/thumb/9b64abc43a54e730e461443da173b51d-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-05/gonz-ucla",
+    "starts_at": 1796531400,
+    "ends_at": 1796542200,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/cbb/2026-12-05/gonz-ucla"
+  },
+  {
     "name": "Willow",
     "poster": "https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -1012,6 +1188,50 @@
     "page": "https://ppv.st/live/nhl/2026-12-03/min-la"
   },
   {
+    "name": "San Jose Sharks vs New York Islanders",
+    "poster": "https://static.ppvservices.st/assets/thumb/f3da088fb6b6195c992dd69025acd249-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-04/sj-nyi",
+    "starts_at": 1796428800,
+    "ends_at": 1796439600,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nhl/2026-12-04/sj-nyi"
+  },
+  {
+    "name": "Chicago Blackhawks vs St. Louis Blues",
+    "poster": "https://static.ppvservices.st/assets/thumb/8ff7f7591e356628da0b505797df7aa8-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-04/chi-stl",
+    "starts_at": 1796432400,
+    "ends_at": 1796443200,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nhl/2026-12-04/chi-stl"
+  },
+  {
+    "name": "Buffalo Sabres vs Vancouver Canucks",
+    "poster": "https://static.ppvservices.st/assets/thumb/72b8e19fbcf9efab7d9465c7db6e5eea-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-04/buf-van",
+    "starts_at": 1796436000,
+    "ends_at": 1796446800,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nhl/2026-12-04/buf-van"
+  },
+  {
+    "name": "Seattle Kraken vs Anaheim Ducks",
+    "poster": "https://static.ppvservices.st/assets/thumb/5389ba522a94e95b9aec3c5b5934258c-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-04/sea-ana",
+    "starts_at": 1796439600,
+    "ends_at": 1796450400,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/nhl/2026-12-04/sea-ana"
+  },
+  {
     "name": "Kill Tony LIVE New Year's Eve 2026",
     "poster": "https://static.ppvservices.st/assets/thumb/b34215465588fabefc5ed64051b4f8fc-thumbnail.jpg",
     "tag": "PPV",
@@ -1043,17 +1263,6 @@
     "ends_at": 10860,
     "status": "live",
     "page": "https://ppv.st/live/tennis-channel"
-  },
-  {
-    "name": "TNA Impact",
-    "poster": "https://static.ppvservices.st/assets/thumb/78f581ee61589a76f6bcdeb095f95c12-thumbnail.jpg",
-    "tag": "Wrestling",
-    "category": "Wrestling",
-    "uri": "tna/2026-12-03",
-    "starts_at": 1796349600,
-    "ends_at": 1796360400,
-    "status": "live",
-    "page": "https://ppv.st/live/tna/2026-12-03"
   },
   {
     "name": "WWE Friday Night Smackdown",
