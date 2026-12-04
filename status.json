@@ -1,18 +1,16 @@
 {
-  "updated_utc": "2026-12-04T20:01:20.619223+00:00",
+  "updated_utc": "2026-12-04T20:16:23.219902+00:00",
   "pages": 29,
-  "candidate_urls": 22,
+  "candidate_urls": 23,
   "live_urls": 0,
-  "published_urls": 22,
+  "published_urls": 23,
   "verified_urls": 0,
-  "not_checked_urls": 22,
+  "not_checked_urls": 23,
   "validation_mode": "discovery_only",
   "unavailable_urls": 0,
-  "live_entries": 16,
+  "live_entries": 17,
   "upcoming_entries": 6,
-  "unsupported_pages": [
-    "https://roxiestreams.info/soccer-streams-10"
-  ],
+  "unsupported_pages": [],
   "errors": [],
   "ppv": {
     "status": "embed-only",
@@ -21,7 +19,7 @@
     "embed_only_events": 121,
     "errors": []
   },
-  "event_groups": 19,
+  "event_groups": 20,
   "event_posters": 6,
   "roxie_source": "https://roxiestreams.info/",
   "roxie_attempts": [
