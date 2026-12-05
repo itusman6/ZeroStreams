@@ -55,10 +55,6 @@ https://admin2.formaturamaxi.com.br/prem.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-10
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/aston.m3u8
-#EXTINF:-1 tvg-id="zerostreams.4b35e1a9c684ead6" tvg-name="LIVE 24/7 — Soccer | Barrow vs Kidderminster Harriers" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Barrow vs Kidderminster Harriers
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-24
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin.formaturamaxi.com.br/fana11.m3u8
 #EXTINF:-1 tvg-id="zerostreams.f1c43ba3b9a93898" tvg-name="LIVE 24/7 — Soccer | Bayer Leverkusen vs M'gladbach" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Bayer Leverkusen vs M'gladbach
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
@@ -151,10 +147,10 @@ https://admin.formaturamaxi.com.br/nhl3.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nhl-streams-4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/nhl4.m3u8
-#EXTINF:-1 tvg-id="zerostreams.97eda52b68c88b06" tvg-name="UPCOMING 2026-12-05 20:30 UTC — NHL | Washington Capitals vs Calgary Flames" tvg-logo="https://static.ppvservices.st/assets/thumb/411b6420c964e819a2ee3a09e5188a3b-thumbnail.jpg" group-title="NHL",UPCOMING 2026-12-05 20:30 UTC — NHL | Washington Capitals vs Calgary Flames
+#EXTINF:-1 tvg-id="zerostreams.44e771e76305c2fd" tvg-name="LIVE 2026-12-05 20:30 UTC — NHL | Washington Capitals vs Calgary Flames" tvg-logo="https://static.ppvservices.st/assets/thumb/411b6420c964e819a2ee3a09e5188a3b-thumbnail.jpg" group-title="NHL",LIVE 2026-12-05 20:30 UTC — NHL | Washington Capitals vs Calgary Flames
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nhl-streams-5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin2.formaturamaxi.com.br/nhl5.m3u8
+https://tedesco.formaturamaxi.com.br/nhl5.m3u8
 #EXTINF:-1 tvg-id="zerostreams.a6b214907c7a09ef" tvg-name="UPCOMING 2026-12-05 23:00 UTC — Live | Benavidez vs Cieslak" tvg-logo="https://static.ppvservices.st/assets/thumb/d4e763c2e73952376ad63b05f6c8a977-thumbnail.jpg" group-title="Live",UPCOMING 2026-12-05 23:00 UTC — Live | Benavidez vs Cieslak
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/ppv-streams-2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
