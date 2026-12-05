@@ -187,17 +187,6 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Tarleton State Texans vs Pittsburgh Panthers",
-    "poster": "https://static.ppvservices.st/assets/thumb/95c055d8ab5e88704fba8427368127c8-thumbnail.jpg",
-    "tag": "College Basketball",
-    "category": "Basketball",
-    "uri": "cbb/2026-12-05/tar-pitt",
-    "starts_at": 1796500800,
-    "ends_at": 1796511600,
-    "status": "live",
-    "page": "https://ppv.st/live/cbb/2026-12-05/tar-pitt"
-  },
-  {
     "name": "Northwestern Wildcats vs BYU Cougars",
     "poster": "https://static.ppvservices.st/assets/thumb/16bdddd140336f412ccd9061a92541f7-thumbnail.jpg",
     "tag": "College Basketball",
@@ -436,7 +425,7 @@
     "uri": "benavidez-vs-cieslak-33409",
     "starts_at": 1796511600,
     "ends_at": 1796533200,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/benavidez-vs-cieslak-33409"
   },
   {
@@ -724,17 +713,6 @@
     "ends_at": 14400,
     "status": "live",
     "page": "https://ppv.st/live/nhl-network-29780"
-  },
-  {
-    "name": "New Jersey Devils vs Pittsburgh Penguins",
-    "poster": "https://static.ppvservices.st/assets/thumb/09385e0c3998f3a1f16ecc1b4efd577e-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-05/nj-pit",
-    "starts_at": 1796500800,
-    "ends_at": 1796511600,
-    "status": "live",
-    "page": "https://ppv.st/live/nhl/2026-12-05/nj-pit"
   },
   {
     "name": "Washington Capitals vs Calgary Flames",
