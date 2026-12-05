@@ -1,15 +1,15 @@
 {
-  "updated_utc": "2026-12-05T06:01:29.577570+00:00",
-  "pages": 50,
-  "candidate_urls": 52,
+  "updated_utc": "2026-12-05T06:16:23.328547+00:00",
+  "pages": 47,
+  "candidate_urls": 47,
   "live_urls": 0,
-  "published_urls": 52,
+  "published_urls": 47,
   "verified_urls": 0,
-  "not_checked_urls": 52,
+  "not_checked_urls": 47,
   "validation_mode": "discovery_only",
   "unavailable_urls": 0,
-  "live_entries": 41,
-  "upcoming_entries": 11,
+  "live_entries": 42,
+  "upcoming_entries": 5,
   "unsupported_pages": [],
   "errors": [],
   "ppv": {
@@ -19,13 +19,13 @@
     "embed_only_events": 128,
     "errors": []
   },
-  "event_groups": 41,
-  "event_posters": 11,
+  "event_groups": 38,
+  "event_posters": 5,
   "roxie_source": "https://roxiestreams.info/",
   "roxie_attempts": [
     {
       "base": "https://roxiestreams.info/",
-      "pages": 50,
+      "pages": 47,
       "errors": []
     }
   ]
