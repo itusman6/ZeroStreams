@@ -91,6 +91,10 @@ https://admin.formaturamaxi.com.br/fana3es.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/golazo.m3u8
+#EXTINF:-1 tvg-id="zerostreams.2c0146c6f22355c7" tvg-name="LIVE 24/7 — Soccer | Monza vs Como" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Monza vs Como
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin2.formaturamaxi.com.br/beinhk.m3u8
 #EXTINF:-1 tvg-id="zerostreams.224067f458b6ded6" tvg-name="LIVE 24/7 — Soccer | Nacional vs Benfica" tvg-logo="https://raw.githubusercontent.com/itusman6/ZeroStreams/main/assets/logos/soccer.png" group-title="Soccer",LIVE 24/7 — Soccer | Nacional vs Benfica
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-14
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
@@ -135,10 +139,6 @@ https://temp.formaturamaxi.com.br/sn.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/ufc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://temp.formaturamaxi.com.br/tnt.m3u8
-#EXTINF:-1 tvg-id="zerostreams.2c0146c6f22355c7" tvg-name="LIVE 2026-12-05 14:00 UTC — Soccer | Monza vs Como" tvg-logo="https://static.ppvservices.st/assets/thumb/5cb2778a2c043909292dbcb738dbc36f-thumbnail.jpg" group-title="Soccer",LIVE 2026-12-05 14:00 UTC — Soccer | Monza vs Como
-#EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
-https://admin2.formaturamaxi.com.br/beinhk.m3u8
 #EXTINF:-1 tvg-id="zerostreams.6849406e6a355733" tvg-name="LIVE 2026-12-05 15:00 UTC — Soccer | Aston Villa vs Crystal Palace" tvg-logo="https://static.ppvservices.st/assets/thumb/979215d240c8a3bf8ab18e9e3a162c9c-thumbnail.jpg" group-title="Soccer",LIVE 2026-12-05 15:00 UTC — Soccer | Aston Villa vs Crystal Palace
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/soccer-streams-10
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)

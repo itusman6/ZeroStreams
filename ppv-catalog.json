@@ -528,17 +528,6 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
-    "name": "Monza vs Como",
-    "poster": "https://static.ppvservices.st/assets/thumb/5cb2778a2c043909292dbcb738dbc36f-thumbnail.jpg",
-    "tag": "Serie A",
-    "category": "Football",
-    "uri": "seriea/2026-12-05/mon-como",
-    "starts_at": 1796479200,
-    "ends_at": 1796488200,
-    "status": "live",
-    "page": "https://ppv.st/live/seriea/2026-12-05/mon-como"
-  },
-  {
     "name": "1. FC Union Berlin vs Hamburg SV",
     "poster": "https://static.ppvservices.st/assets/thumb/d0b33ec7042cb518e5fa49b575776c36-thumbnail.jpg",
     "tag": "Bundesliga",
