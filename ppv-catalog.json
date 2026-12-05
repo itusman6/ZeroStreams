@@ -227,7 +227,7 @@
     "uri": "cbb/2026-12-05/neb-crei",
     "starts_at": 1796493600,
     "ends_at": 1796504400,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cbb/2026-12-05/neb-crei"
   },
   {
@@ -526,17 +526,6 @@
     "ends_at": 10800,
     "status": "live",
     "page": "https://ppv.st/live/247-fox-cricket"
-  },
-  {
-    "name": "Willem II vs Feyenoord Rotterdam",
-    "poster": "https://static.ppvservices.st/assets/thumb/326102f58a867f8c0f603d2c4eeddd2b-thumbnail.jpg",
-    "tag": "Eredivisie",
-    "category": "Football",
-    "uri": "eredivisie/2026-12-05/wil-fey",
-    "starts_at": 1796484600,
-    "ends_at": 1796493600,
-    "status": "live",
-    "page": "https://ppv.st/live/eredivisie/2026-12-05/wil-fey"
   },
   {
     "name": "Lille vs AJ Auxerre",
@@ -975,7 +964,7 @@
     "uri": "nhl/2026-12-05/det-bos",
     "starts_at": 1796493600,
     "ends_at": 1796504400,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-12-05/det-bos"
   },
   {
@@ -986,7 +975,7 @@
     "uri": "nhl/2026-12-05/fla-mtl",
     "starts_at": 1796493600,
     "ends_at": 1796504400,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-12-05/fla-mtl"
   },
   {
