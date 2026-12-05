@@ -715,17 +715,6 @@
     "page": "https://ppv.st/live/nhl-network-29780"
   },
   {
-    "name": "Washington Capitals vs Calgary Flames",
-    "poster": "https://static.ppvservices.st/assets/thumb/411b6420c964e819a2ee3a09e5188a3b-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-05/wsh-cgy",
-    "starts_at": 1796502600,
-    "ends_at": 1796513400,
-    "status": "live",
-    "page": "https://ppv.st/live/nhl/2026-12-05/wsh-cgy"
-  },
-  {
     "name": "Tampa Bay Lightning vs Ottawa Senators",
     "poster": "https://static.ppvservices.st/assets/thumb/71c01489d7e37bf0469e6b4ac4c68e21-thumbnail.jpg",
     "tag": "NHL",
