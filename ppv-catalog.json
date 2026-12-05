@@ -198,28 +198,6 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Arizona Wildcats vs St. John's Red Storm",
-    "poster": "https://static.ppvservices.st/assets/thumb/7050d2aec03a37e8f98981bb1cf2f28f-thumbnail.jpg",
-    "tag": "College Basketball",
-    "category": "Basketball",
-    "uri": "cbb/2026-12-05/ariz-sju",
-    "starts_at": 1796490000,
-    "ends_at": 1796500800,
-    "status": "live",
-    "page": "https://ppv.st/live/cbb/2026-12-05/ariz-sju"
-  },
-  {
-    "name": "Louisville Cardinals vs Michigan Wolverines",
-    "poster": "https://static.ppvservices.st/assets/thumb/c09deafb2618e6966dd5d8f6be5b523d-thumbnail.jpg",
-    "tag": "College Basketball",
-    "category": "Basketball",
-    "uri": "cbb/2026-12-05/lou-mich",
-    "starts_at": 1796490000,
-    "ends_at": 1796500800,
-    "status": "live",
-    "page": "https://ppv.st/live/cbb/2026-12-05/lou-mich"
-  },
-  {
     "name": "Nebraska Cornhuskers vs Creighton Bluejays",
     "poster": "https://static.ppvservices.st/assets/thumb/f082e885dd0af8468ab71f64252e7f21-thumbnail.jpg",
     "tag": "College Basketball",
@@ -260,7 +238,7 @@
     "uri": "cbb/2026-12-05/tar-pitt",
     "starts_at": 1796500800,
     "ends_at": 1796511600,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cbb/2026-12-05/tar-pitt"
   },
   {
@@ -528,39 +506,6 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
-    "name": "Villarreal vs Real Sociedad",
-    "poster": "https://static.ppvservices.st/assets/thumb/05beb6af531c6a76c1cdd58458ad66f1-thumbnail.jpg",
-    "tag": "LaLiga",
-    "category": "Football",
-    "uri": "laliga/2026-12-05/vil-rso",
-    "starts_at": 1796491800,
-    "ends_at": 1796500800,
-    "status": "live",
-    "page": "https://ppv.st/live/laliga/2026-12-05/vil-rso"
-  },
-  {
-    "name": "Eintracht Frankfurt vs Werder Bremen",
-    "poster": "https://static.ppvservices.st/assets/thumb/67152e23b56f43b1f416ab4ef492d3ca-thumbnail.jpg",
-    "tag": "Bundesliga",
-    "category": "Football",
-    "uri": "bundesliga/2026-12-05/sge-svw",
-    "starts_at": 1796491800,
-    "ends_at": 1796500800,
-    "status": "live",
-    "page": "https://ppv.st/live/bundesliga/2026-12-05/sge-svw"
-  },
-  {
-    "name": "Nottingham Forest vs Brighton & Hove Albion",
-    "poster": "https://static.ppvservices.st/assets/thumb/faf2cc2691170ec6587d74cb57c3e75c-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "pl/2026-12-05/nfo-bha",
-    "starts_at": 1796491800,
-    "ends_at": 1796500800,
-    "status": "live",
-    "page": "https://ppv.st/live/pl/2026-12-05/nfo-bha"
-  },
-  {
     "name": "Sparta Rotterdam vs NEC Nijmegen",
     "poster": "https://static.ppvservices.st/assets/thumb/8a3c8b1b8d50d644530be64e92db8ed8-thumbnail.jpg",
     "tag": "Eredivisie",
@@ -634,7 +579,7 @@
     "uri": "laliga/2026-12-05/bar-cel",
     "starts_at": 1796500800,
     "ends_at": 1796509800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/laliga/2026-12-05/bar-cel"
   },
   {
@@ -645,7 +590,7 @@
     "uri": "pl/2026-12-05/bre-mci",
     "starts_at": 1796500800,
     "ends_at": 1796509800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/pl/2026-12-05/bre-mci"
   },
   {
@@ -656,7 +601,7 @@
     "uri": "eredivisie/2026-12-05/for-pec",
     "starts_at": 1796500800,
     "ends_at": 1796509800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/eredivisie/2026-12-05/for-pec"
   },
   {
@@ -964,7 +909,7 @@
     "uri": "nhl/2026-12-05/nj-pit",
     "starts_at": 1796500800,
     "ends_at": 1796511600,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-12-05/nj-pit"
   },
   {
