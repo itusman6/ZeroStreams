@@ -18,7 +18,7 @@
     "uri": "cfb/2026-12-04/ttu-utah",
     "starts_at": 1796432400,
     "ends_at": 1796446800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cfb/2026-12-04/ttu-utah"
   },
   {
@@ -29,7 +29,7 @@
     "uri": "cfb/2026-12-05/sdsu-bois",
     "starts_at": 1796432400,
     "ends_at": 1796446800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cfb/2026-12-05/sdsu-bois"
   },
   {
@@ -1063,7 +1063,7 @@
     "uri": "nhl/2026-12-04/chi-stl",
     "starts_at": 1796432400,
     "ends_at": 1796443200,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-12-04/chi-stl"
   },
   {
@@ -1162,7 +1162,7 @@
     "uri": "wwe/2026-12-04",
     "starts_at": 1796432400,
     "ends_at": 1796443200,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/wwe/2026-12-04"
   },
   {
