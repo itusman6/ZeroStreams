@@ -11,17 +11,6 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
-    "name": "Wake Forest Demon Deacons vs Miami Hurricanes",
-    "poster": "https://static.ppvservices.st/assets/thumb/55b7ff1057d44307954bc79485f80571-thumbnail.jpg",
-    "tag": "College Football",
-    "category": "American Football",
-    "uri": "cfb/2026-12-05/wake-mia",
-    "starts_at": 1796490000,
-    "ends_at": 1796504400,
-    "status": "live",
-    "page": "https://ppv.st/live/cfb/2026-12-05/wake-mia"
-  },
-  {
     "name": "Texas Longhorns vs Georgia Bulldogs",
     "poster": "https://static.ppvservices.st/assets/thumb/fc82038823b04771c7bdd73ea1b159f9-thumbnail.jpg",
     "tag": "College Football",
@@ -29,7 +18,7 @@
     "uri": "cfb/2026-12-05/tex-uga",
     "starts_at": 1796504400,
     "ends_at": 1796518800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cfb/2026-12-05/tex-uga"
   },
   {
@@ -198,17 +187,6 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Nebraska Cornhuskers vs Creighton Bluejays",
-    "poster": "https://static.ppvservices.st/assets/thumb/f082e885dd0af8468ab71f64252e7f21-thumbnail.jpg",
-    "tag": "College Basketball",
-    "category": "Basketball",
-    "uri": "cbb/2026-12-05/neb-crei",
-    "starts_at": 1796493600,
-    "ends_at": 1796504400,
-    "status": "live",
-    "page": "https://ppv.st/live/cbb/2026-12-05/neb-crei"
-  },
-  {
     "name": "Hofstra Pride vs LSU Tigers",
     "poster": "https://static.ppvservices.st/assets/thumb/8389473ba311b95a11788890b728b8d3-thumbnail.jpg",
     "tag": "College Basketball",
@@ -249,7 +227,7 @@
     "uri": "cbb/2026-12-05/nu-byu",
     "starts_at": 1796504400,
     "ends_at": 1796515200,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cbb/2026-12-05/nu-byu"
   },
   {
@@ -260,7 +238,7 @@
     "uri": "cbb/2026-12-05/usc-ore",
     "starts_at": 1796504400,
     "ends_at": 1796515200,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cbb/2026-12-05/usc-ore"
   },
   {
@@ -856,28 +834,6 @@
     "ends_at": 14400,
     "status": "live",
     "page": "https://ppv.st/live/nhl-network-29780"
-  },
-  {
-    "name": "Detroit Red Wings vs Boston Bruins",
-    "poster": "https://static.ppvservices.st/assets/thumb/b6c3dd36c09c7849fd6634985fa9cac2-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-05/det-bos",
-    "starts_at": 1796493600,
-    "ends_at": 1796504400,
-    "status": "live",
-    "page": "https://ppv.st/live/nhl/2026-12-05/det-bos"
-  },
-  {
-    "name": "Florida Panthers vs Montreal Canadiens",
-    "poster": "https://static.ppvservices.st/assets/thumb/fa968477626c24222e2a223240686b53-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-05/fla-mtl",
-    "starts_at": 1796493600,
-    "ends_at": 1796504400,
-    "status": "live",
-    "page": "https://ppv.st/live/nhl/2026-12-05/fla-mtl"
   },
   {
     "name": "Columbus Blue Jackets vs Nashville Predators",
