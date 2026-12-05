@@ -473,50 +473,6 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
-    "name": "Napoli vs Lecce",
-    "poster": "https://static.ppvservices.st/assets/thumb/730ad9b586d9449ef2858c88247762c0-thumbnail.jpg",
-    "tag": "Serie A",
-    "category": "Football",
-    "uri": "seriea/2026-12-05/nap-lec",
-    "starts_at": 1796499900,
-    "ends_at": 1796508900,
-    "status": "live",
-    "page": "https://ppv.st/live/seriea/2026-12-05/nap-lec"
-  },
-  {
-    "name": "AS Monaco vs Angers",
-    "poster": "https://static.ppvservices.st/assets/thumb/ab59d36c1e8568c59cb7eee0ec775271-thumbnail.jpg",
-    "tag": "Ligue 1",
-    "category": "Football",
-    "uri": "ligue1/2026-12-05/mon-ang",
-    "starts_at": 1796499900,
-    "ends_at": 1796508900,
-    "status": "live",
-    "page": "https://ppv.st/live/ligue1/2026-12-05/mon-ang"
-  },
-  {
-    "name": "Paris FC vs Le Mans",
-    "poster": "https://static.ppvservices.st/assets/thumb/7816cce0610c8f2b733399183d07e16c-thumbnail.jpg",
-    "tag": "Ligue 1",
-    "category": "Football",
-    "uri": "ligue1/2026-12-05/par-mns",
-    "starts_at": 1796499900,
-    "ends_at": 1796508900,
-    "status": "live",
-    "page": "https://ppv.st/live/ligue1/2026-12-05/par-mns"
-  },
-  {
-    "name": "Strasbourg vs Lorient",
-    "poster": "https://static.ppvservices.st/assets/thumb/491afdf963c3042edfa8b00a09060da3-thumbnail.jpg",
-    "tag": "Ligue 1",
-    "category": "Football",
-    "uri": "ligue1/2026-12-05/str-lor",
-    "starts_at": 1796499900,
-    "ends_at": 1796508900,
-    "status": "live",
-    "page": "https://ppv.st/live/ligue1/2026-12-05/str-lor"
-  },
-  {
     "name": "Barcelona vs Celta Vigo",
     "poster": "https://static.ppvservices.st/assets/thumb/baab0ccac534acf1c57f3f86328a796b-thumbnail.jpg",
     "tag": "LaLiga",
