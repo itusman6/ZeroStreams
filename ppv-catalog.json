@@ -484,17 +484,6 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
-    "name": "AZ Alkmaar vs PSV Eindhoven",
-    "poster": "https://static.ppvservices.st/assets/thumb/565c1d73da57f74744fdb3ccc5964567-thumbnail.jpg",
-    "tag": "Eredivisie",
-    "category": "Football",
-    "uri": "eredivisie/2026-12-05/az-psv",
-    "starts_at": 1796497200,
-    "ends_at": 1796506200,
-    "status": "live",
-    "page": "https://ppv.st/live/eredivisie/2026-12-05/az-psv"
-  },
-  {
     "name": "Napoli vs Lecce",
     "poster": "https://static.ppvservices.st/assets/thumb/730ad9b586d9449ef2858c88247762c0-thumbnail.jpg",
     "tag": "Serie A",
