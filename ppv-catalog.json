@@ -238,7 +238,7 @@
     "uri": "cbb/2026-12-05/hof-lsu",
     "starts_at": 1796497200,
     "ends_at": 1796508000,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cbb/2026-12-05/hof-lsu"
   },
   {
@@ -528,17 +528,6 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
-    "name": "Manchester United vs Coventry City",
-    "poster": "https://static.ppvservices.st/assets/thumb/07ce678de48b34ab5dacee04e37d9e2e-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "pl/2026-12-05/mun-cov",
-    "starts_at": 1796488200,
-    "ends_at": 1796497200,
-    "status": "live",
-    "page": "https://ppv.st/live/pl/2026-12-05/mun-cov"
-  },
-  {
     "name": "Frosinone vs Inter Milan",
     "poster": "https://static.ppvservices.st/assets/thumb/fb7fac195a0f8929331f8bdaea670237-thumbnail.jpg",
     "tag": "Serie A",
@@ -601,7 +590,7 @@
     "uri": "eredivisie/2026-12-05/az-psv",
     "starts_at": 1796497200,
     "ends_at": 1796506200,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/eredivisie/2026-12-05/az-psv"
   },
   {
@@ -975,7 +964,7 @@
     "uri": "nhl/2026-12-05/cbj-nsh",
     "starts_at": 1796497200,
     "ends_at": 1796508000,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-12-05/cbj-nsh"
   },
   {
