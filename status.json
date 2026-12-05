@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-05T13:46:23.232580+00:00",
+  "updated_utc": "2026-12-05T14:01:41.426996+00:00",
   "pages": 54,
   "candidate_urls": 54,
   "live_urls": 0,
@@ -8,8 +8,8 @@
   "not_checked_urls": 54,
   "validation_mode": "discovery_only",
   "unavailable_urls": 0,
-  "live_entries": 33,
-  "upcoming_entries": 21,
+  "live_entries": 34,
+  "upcoming_entries": 20,
   "unsupported_pages": [],
   "errors": [],
   "ppv": {
