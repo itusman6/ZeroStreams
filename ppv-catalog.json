@@ -198,17 +198,6 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "San Antonio Spurs vs Dallas Mavericks",
-    "poster": "https://static.ppvservices.st/assets/thumb/099c013aafb0f83b764db732044e6f30-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-04/sa-dal",
-    "starts_at": 1796437800,
-    "ends_at": 1796448600,
-    "status": "live",
-    "page": "https://ppv.st/live/nba/2026-12-04/sa-dal"
-  },
-  {
     "name": "Cairns Taipans vs South East Melbourne Phoenix",
     "poster": "https://static.ppvservices.st/assets/thumb/66810d9a275fc3627ea6c42a5338a011-thumbnail.jpg",
     "tag": "NBL",
