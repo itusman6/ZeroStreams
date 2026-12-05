@@ -495,6 +495,28 @@
     "page": "https://ppv.st/live/nba/2026-12-06/sac-den"
   },
   {
+    "name": "UFC Fight Night: Adesanya vs Kopylov",
+    "poster": "https://static.ppvservices.st/assets/thumb/bc896ad9b87b3654a3afd6a342ac29cb-thumbnail.jpg",
+    "tag": "MMA",
+    "category": "Combat Sports",
+    "uri": "ufc-fight-night-adesanya-vs-kopylov-33406",
+    "starts_at": 1796482800,
+    "ends_at": 1796515200,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/ufc-fight-night-adesanya-vs-kopylov-33406"
+  },
+  {
+    "name": "Benavidez vs Cieslak",
+    "poster": "https://static.ppvservices.st/assets/thumb/d4e763c2e73952376ad63b05f6c8a977-thumbnail.jpg",
+    "tag": "Boxing",
+    "category": "Combat Sports",
+    "uri": "benavidez-vs-cieslak-33409",
+    "starts_at": 1796511600,
+    "ends_at": 1796533200,
+    "status": "upcoming",
+    "page": "https://ppv.st/live/benavidez-vs-cieslak-33409"
+  },
+  {
     "name": "Willow",
     "poster": "https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg",
     "tag": "24/7 channel",
