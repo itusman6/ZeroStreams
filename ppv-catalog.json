@@ -220,39 +220,6 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Philadelphia 76ers vs Atlanta Hawks",
-    "poster": "https://static.ppvservices.st/assets/thumb/0484991b4fa2b00731d0902286b236a1-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-04/phi-atl",
-    "starts_at": 1796428800,
-    "ends_at": 1796439600,
-    "status": "live",
-    "page": "https://ppv.st/live/nba/2026-12-04/phi-atl"
-  },
-  {
-    "name": "UConn Huskies vs Illinois Fighting Illini",
-    "poster": "https://static.ppvservices.st/assets/thumb/622628e264c593fece5afb3e417035c9-thumbnail.jpg",
-    "tag": "College Basketball",
-    "category": "Basketball",
-    "uri": "cbb/2026-12-04/conn-ill",
-    "starts_at": 1796428800,
-    "ends_at": 1796439600,
-    "status": "live",
-    "page": "https://ppv.st/live/cbb/2026-12-04/conn-ill"
-  },
-  {
-    "name": "Harvard Crimson vs Duke Blue Devils",
-    "poster": "https://static.ppvservices.st/assets/thumb/9171074a38dd4234c95cb4f5cea5bbe0-thumbnail.jpg",
-    "tag": "College Basketball",
-    "category": "Basketball",
-    "uri": "cbb/2026-12-04/harv-duke",
-    "starts_at": 1796428800,
-    "ends_at": 1796439600,
-    "status": "live",
-    "page": "https://ppv.st/live/cbb/2026-12-04/harv-duke"
-  },
-  {
     "name": "San Antonio Spurs vs Dallas Mavericks",
     "poster": "https://static.ppvservices.st/assets/thumb/099c013aafb0f83b764db732044e6f30-thumbnail.jpg",
     "tag": "NBA",
@@ -1045,17 +1012,6 @@
     "page": "https://ppv.st/live/nhl-network-29780"
   },
   {
-    "name": "San Jose Sharks vs New York Islanders",
-    "poster": "https://static.ppvservices.st/assets/thumb/f3da088fb6b6195c992dd69025acd249-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-04/sj-nyi",
-    "starts_at": 1796428800,
-    "ends_at": 1796439600,
-    "status": "live",
-    "page": "https://ppv.st/live/nhl/2026-12-04/sj-nyi"
-  },
-  {
     "name": "Chicago Blackhawks vs St. Louis Blues",
     "poster": "https://static.ppvservices.st/assets/thumb/8ff7f7591e356628da0b505797df7aa8-thumbnail.jpg",
     "tag": "NHL",
@@ -1085,7 +1041,7 @@
     "uri": "nhl/2026-12-04/sea-ana",
     "starts_at": 1796439600,
     "ends_at": 1796450400,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/nhl/2026-12-04/sea-ana"
   },
   {
