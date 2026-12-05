@@ -18,7 +18,7 @@
     "uri": "cfb/2026-12-05/wake-mia",
     "starts_at": 1796490000,
     "ends_at": 1796504400,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cfb/2026-12-05/wake-mia"
   },
   {
@@ -205,7 +205,7 @@
     "uri": "cbb/2026-12-05/ariz-sju",
     "starts_at": 1796490000,
     "ends_at": 1796500800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cbb/2026-12-05/ariz-sju"
   },
   {
@@ -216,7 +216,7 @@
     "uri": "cbb/2026-12-05/lou-mich",
     "starts_at": 1796490000,
     "ends_at": 1796500800,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/cbb/2026-12-05/lou-mich"
   },
   {
@@ -528,61 +528,6 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
-    "name": "1. FC Union Berlin vs Hamburg SV",
-    "poster": "https://static.ppvservices.st/assets/thumb/d0b33ec7042cb518e5fa49b575776c36-thumbnail.jpg",
-    "tag": "Bundesliga",
-    "category": "Football",
-    "uri": "bundesliga/2026-12-05/fcu-hsv",
-    "starts_at": 1796481000,
-    "ends_at": 1796490000,
-    "status": "live",
-    "page": "https://ppv.st/live/bundesliga/2026-12-05/fcu-hsv"
-  },
-  {
-    "name": "Bayer Leverkusen vs Borussia M\u00f6nchengladbach",
-    "poster": "https://static.ppvservices.st/assets/thumb/da11f767c1c01acbfcd623000077349a-thumbnail.jpg",
-    "tag": "Bundesliga",
-    "category": "Football",
-    "uri": "bundesliga/2026-12-05/b04-bmg",
-    "starts_at": 1796481000,
-    "ends_at": 1796490000,
-    "status": "live",
-    "page": "https://ppv.st/live/bundesliga/2026-12-05/b04-bmg"
-  },
-  {
-    "name": "FC Augsburg vs FC Cologne",
-    "poster": "https://static.ppvservices.st/assets/thumb/7738f914e3fdb273fe5868adb2491323-thumbnail.jpg",
-    "tag": "Bundesliga",
-    "category": "Football",
-    "uri": "bundesliga/2026-12-05/fca-koe",
-    "starts_at": 1796481000,
-    "ends_at": 1796490000,
-    "status": "live",
-    "page": "https://ppv.st/live/bundesliga/2026-12-05/fca-koe"
-  },
-  {
-    "name": "RB Leipzig vs Mainz",
-    "poster": "https://static.ppvservices.st/assets/thumb/eaf70ec74cb0b487f6989539269de9ff-thumbnail.jpg",
-    "tag": "Bundesliga",
-    "category": "Football",
-    "uri": "bundesliga/2026-12-05/rbl-m05",
-    "starts_at": 1796481000,
-    "ends_at": 1796490000,
-    "status": "live",
-    "page": "https://ppv.st/live/bundesliga/2026-12-05/rbl-m05"
-  },
-  {
-    "name": "SC Freiburg vs TSG Hoffenheim",
-    "poster": "https://static.ppvservices.st/assets/thumb/4f4b5d2ba7a5305d3a0fbc2051b30cd0-thumbnail.jpg",
-    "tag": "Bundesliga",
-    "category": "Football",
-    "uri": "bundesliga/2026-12-05/scf-tsg",
-    "starts_at": 1796481000,
-    "ends_at": 1796490000,
-    "status": "live",
-    "page": "https://ppv.st/live/bundesliga/2026-12-05/scf-tsg"
-  },
-  {
     "name": "AFC Bournemouth vs Hull City",
     "poster": "https://static.ppvservices.st/assets/thumb/bfb4200b89e061a9b981e3d735400c05-thumbnail.jpg",
     "tag": "Premier League",
@@ -614,17 +559,6 @@
     "ends_at": 1796491800,
     "status": "live",
     "page": "https://ppv.st/live/pl/2026-12-05/lee-ips"
-  },
-  {
-    "name": "Manchester United vs Coventry City",
-    "poster": "https://static.ppvservices.st/assets/thumb/07ce678de48b34ab5dacee04e37d9e2e-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "pl/2026-12-05/mun-cov",
-    "starts_at": 1796482800,
-    "ends_at": 1796491800,
-    "status": "live",
-    "page": "https://ppv.st/live/pl/2026-12-05/mun-cov"
   },
   {
     "name": "Rayo Vallecano vs Levante",
@@ -660,6 +594,17 @@
     "page": "https://ppv.st/live/ligue1/2026-12-05/lill-aux"
   },
   {
+    "name": "Manchester United vs Coventry City",
+    "poster": "https://static.ppvservices.st/assets/thumb/07ce678de48b34ab5dacee04e37d9e2e-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-05/mun-cov",
+    "starts_at": 1796488200,
+    "ends_at": 1796497200,
+    "status": "live",
+    "page": "https://ppv.st/live/pl/2026-12-05/mun-cov"
+  },
+  {
     "name": "Frosinone vs Inter Milan",
     "poster": "https://static.ppvservices.st/assets/thumb/fb7fac195a0f8929331f8bdaea670237-thumbnail.jpg",
     "tag": "Serie A",
@@ -667,7 +612,7 @@
     "uri": "seriea/2026-12-05/fro-int",
     "starts_at": 1796490000,
     "ends_at": 1796499000,
-    "status": "upcoming",
+    "status": "live",
     "page": "https://ppv.st/live/seriea/2026-12-05/fro-int"
   },
   {
